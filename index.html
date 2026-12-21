@@ -2,80 +2,107 @@
 <html lang="en">
 <head>
 <!--
-  NOOR UL IMAN ISLAMIC INSTITUTE — WEBSITE v2 (Visual & Conversion Edition)
-  Branding aap ke logo se li gayi hai: navy blue + gold + white.
+  NOOR UL IMAN ISLAMIC INSTITUTE - WEBSITE v4 (Research-Backed Funnel Edition)
+  Single-file website: saara CSS aur JS isi file mein. Koi local image nahi -
+  logo built-in SVG hai (aap ke logo ke rang: navy + gold).
 
-  LOGO: apni image ko 'logo.jpeg' naam se IS file ke saath same folder mein rakhein,
-  header mein asli logo load ho jayega. Agar file na ho to matching SVG mark show hota hai.
+  FUNNEL FEATURES:
+  1) Exit-intent popup (desktop: mouse bahar; mobile: 45s, agar WhatsApp click na ho)
+  2) Urgency announcement bar (EDITABLE-1: text apne haqeeqat ke mutabiq check karein)
+  3) Har section ke baad micro-CTA + social proof
+  4) 'One free lesson' lead magnet (pehle muft sample, phir offer)
+  5) Teachers trust section (EDITABLE-2: teacher-switch policy confirm karein)
+  6) A/B headline test: link ke aakhir mein ?v=2 lagane par variant B dikhega
 
   BAAD MEIN ADD KARNE KE LIYE:
-  1) VOICE REVIEWS: 'VOICE-SLOT' search karein, har card mein placeholder ki jagah
-     <audio controls src="review-1.mp3"></audio> laga dein.
-  2) AYAT OF THE DAY: 'AYAT' search karein. Sacred text mein typo maaf nahi, is liye
-     maine koi verse embed nahi ki. Aap apni verified verses yahan khud paste karein.
+  - VOICE REVIEWS: 'VOICE-SLOT' search karein, placeholder ki jagah audio tag lagayen
+  - AYAT: 'AYAT' search karein, apni verified verses khud paste karein
+  - og:image: Phase 3 mein banner add karein
 
   PHASES: 1) Frontend (yeh file)  2) Backend: admin dashboard, database, audio uploads,
-  review approval (Perch Terminal/Desktop par aap ke computer mein banega)
+  review approval, analytics (Perch Terminal/Desktop par banega)
   3) Production: testing, security, domain, deployment, SEO.
 
-  NOTE: Yeh file untested hai. Browser mein khol kar pehli nazar khud check karein.
+  NOTE: Yeh file untested hai. Browser mein khol kar khud check karein.
 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Noor ul Iman Islamic Institute — Online Quran Classes with Female Teachers</title>
-<meta name="description" content="Live one-to-one online Quran classes with female teachers for girls, mothers and children, and a qualified Qari for boys and men. Free demo class. Students in the US, UK, Canada, Australia and more.">
+<meta name="description" content="Live one-to-one online Quran classes with female teachers for girls, mothers and children, and a qualified Qari for boys and men. Free demo lesson. Students in the US, UK, Canada, Australia and more.">
 <meta property="og:title" content="Noor ul Iman Islamic Institute — Online Quran Classes">
-<meta property="og:description" content="Live 1-to-1 Quran classes with female teachers. Your first class is free.">
+<meta property="og:description" content="Live 1-to-1 Quran classes with female teachers. Your first lesson is free.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#122e55">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23122e55'/%3E%3Cpath d='M32 12c7 9 11 14 11 22a11 11 0 1 1-22 0c0-8 4-13 11-22z' fill='%23d29a3a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","name":"Noor ul Iman Islamic Institute","telephone":"+92-318-4400920","founder":{"@type":"Person","name":"Areeba Tabassum"},"description":"Live one-to-one online Quran classes with female teachers for girls, mothers and children, and a qualified Qari for boys and men."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the first lesson really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your demo lesson is completely free. You decide after it whether to continue."}},{"@type":"Question","name":"Who will teach my child?","acceptedAnswer":{"@type":"Answer","text":"Girls, mothers and children are taught by female teachers. Boys and men are taught by a qualified Qari."}},{"@type":"Question","name":"What if my child is shy?","acceptedAnswer":{"@type":"Answer","text":"One-to-one means no classmates watching. Shy students usually open up in the very first lesson."}},{"@type":"Question","name":"What if we miss a class?","acceptedAnswer":{"@type":"Answer","text":"The lesson is recorded, and your teacher helps you catch up in the next class."}},{"@type":"Question","name":"Can I sit in my child's class?","acceptedAnswer":{"@type":"Answer","text":"Yes. Parents are always welcome to sit in. We encourage it."}},{"@type":"Question","name":"What do we need for class?","acceptedAnswer":{"@type":"Answer","text":"A phone, tablet or computer with internet. We guide you through the setup on WhatsApp."}},{"@type":"Question","name":"Are classes live or recorded?","acceptedAnswer":{"@type":"Answer","text":"Both. You learn live, one-to-one, and every topic is also recorded so you can revise anytime."}},{"@type":"Question","name":"We live outside Pakistan. Can we join?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our students learn from the US, UK, Canada, Australia and more. Class times are set to your time zone."}},{"@type":"Question","name":"How do we start?","acceptedAnswer":{"@type":"Answer","text":"Message us on WhatsApp at 0318 4400920. We reply within 24 hours and book your free lesson."}}]}]}
+</script>
 <style>
 :root{
   --navy:#122e55; --navy2:#0b2140; --navy3:#1b4070;
   --gold:#d29a3a; --gold2:#b57f22; --goldsoft:rgba(210,154,58,.14);
-  --cream:#faf7ef; --paper:#fffdf8; --ink:#22314a; --muted:#5a6b85;
+  --cream:#f4efe3; --paper:#fffdf8; --ink:#22314a; --muted:#5a6b85;
   --line:rgba(18,46,85,.14); --linew:rgba(255,255,255,.14);
   --serif:'Playfair Display',Georgia,serif; --sans:'Manrope',sans-serif; --ar:'Amiri',serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 ::selection{background:var(--gold);color:var(--navy2)}
 img,svg{display:block}
+svg{flex:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-section{padding:92px 0;scroll-margin-top:90px}
+section{padding:88px 0;scroll-margin-top:96px}
+.card-sec{border-radius:clamp(24px,4vw,44px);margin:22px clamp(10px,2.5vw,28px) 0}
+.bg-white{background:#fff}
+.bg-cream{background:var(--cream)}
 .pattern{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 6l7 14 15 3-11 11 3 15-14-7-14 7 3-15-11-11 15-3z' fill='none' stroke='%23ffffff' stroke-opacity='.05'/%3E%3C/svg%3E")}
+#sbar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:90}
 
-/* ---------- header ---------- */
+/* topbar */
+.topbar{background:var(--navy2);color:#ffd98a;font-size:.82rem;font-weight:700;text-align:center;padding:9px 44px;position:relative;z-index:60}
+.topbar b{color:#fff}
+.topbar button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#ffd98a;cursor:pointer;font-size:1.05rem;line-height:1;padding:4px}
+
+/* header */
 header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:78px;position:relative}
 .logo-wrap{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo-img,.logo-mark{width:46px;height:46px;object-fit:contain;border-radius:10px}
+.logo-mark{width:46px;height:46px}
 .brand{font-family:var(--serif);font-weight:700;font-size:1.28rem;line-height:1.05;color:var(--navy)}
 .brand span{display:block;font-family:var(--sans);font-weight:700;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
-.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links{display:flex;gap:26px;align-items:center}
 .nav-links a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--ink)}
 .nav-links a:hover{color:var(--gold2)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;font-size:1.1rem;line-height:1;color:var(--navy)}
 
-/* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:.95rem;text-decoration:none;transition:transform .2s,background .2s,color .2s,box-shadow .2s;border:1px solid transparent;white-space:nowrap}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:.95rem;text-decoration:none;transition:transform .2s,background .2s,color .2s,box-shadow .2s;border:1px solid transparent;white-space:nowrap;cursor:pointer}
 .btn:active{transform:scale(.97)}
-.btn-gold{background:var(--gold);color:var(--navy2);box-shadow:0 10px 26px rgba(210,154,58,.35)}
+.btn-gold{background:var(--gold);color:var(--navy2);box-shadow:0 10px 26px rgba(210,154,58,.35);position:relative;overflow:hidden}
+.btn-gold::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.8s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,55%{left:-80%}100%{left:140%}}
 .btn-gold:hover{background:var(--gold2)}
 .btn-navy{background:var(--navy);color:#fff}
 .btn-navy:hover{background:var(--navy3)}
-.btn-ghost{border-color:var(--line);color:var(--navy)}
+.btn-ghost{border-color:var(--line);color:var(--navy);background:#fff}
 .btn-ghost:hover{border-color:var(--gold2);color:var(--gold2)}
 .btn-l{border-color:var(--linew);color:#fff}
 .btn-l:hover{border-color:var(--gold);color:var(--gold)}
-.wa-ico{width:20px;height:20px;fill:currentColor}
+.wa-ico{width:20px;height:20px;fill:currentColor;flex:none}
 
-/* ---------- hero ---------- */
-.hero{position:relative;background:radial-gradient(1100px 600px at 78% -10%,rgba(210,154,58,.28),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(27,64,112,.9),transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy) 55%,var(--navy3));color:#fff;padding:96px 0 100px;overflow:hidden}
+/* hero */
+.hero{position:relative;background:radial-gradient(1100px 600px at 78% -10%,rgba(210,154,58,.28),transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy) 55%,var(--navy3));color:#fff;padding:92px 0 104px;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:-35% -15%;background:repeating-conic-gradient(from 0deg at 72% 16%,rgba(210,154,58,.09) 0deg 3deg,transparent 3deg 16deg);-webkit-mask:radial-gradient(58% 58% at 72% 16%,#000 0%,transparent 72%);mask:radial-gradient(58% 58% at 72% 16%,#000 0%,transparent 72%);animation:slowspin 80s linear infinite;pointer-events:none}
+@keyframes slowspin{to{transform:rotate(360deg)}}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;pointer-events:none}
+.orb.o1{width:340px;height:340px;background:radial-gradient(circle,rgba(210,154,58,.55),transparent 70%);top:-90px;right:-60px;animation:drift 11s ease-in-out infinite alternate}
+.orb.o2{width:280px;height:280px;background:radial-gradient(circle,rgba(27,64,112,.9),transparent 70%);bottom:-80px;left:-70px;animation:drift 13s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(34px)}}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;position:relative;z-index:2}
 .bismillah{font-family:var(--ar);font-size:1.65rem;color:var(--gold);margin-bottom:16px}
 .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid var(--linew);border-radius:999px;padding:8px 16px;font-size:.8rem;font-weight:700;letter-spacing:.04em;margin-bottom:22px}
@@ -83,26 +110,36 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.92);backdro
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(210,154,58,.5)}50%{box-shadow:0 0 0 7px rgba(210,154,58,0)}}
 h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,5.6vw,4.4rem);line-height:1.07;letter-spacing:-.01em;margin-bottom:20px}
 h1 em{font-style:italic;color:var(--gold)}
-.hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.82);max-width:32em;margin-bottom:30px}
+.hero p.lead{font-size:1.1rem;color:rgba(255,255,255,.82);max-width:32em;margin-bottom:28px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.stars-row{margin-top:22px;display:flex;align-items:center;gap:10px;font-size:.9rem;color:rgba(255,255,255,.75)}
-.stars{color:var(--gold);letter-spacing:2px;font-size:1rem}
+.trust-row{margin-top:20px;display:flex;gap:18px;flex-wrap:wrap;font-size:.86rem;font-weight:700;color:rgba(255,255,255,.8)}
+.trust-row span{display:inline-flex;align-items:center;gap:7px}
+.trust-row b{color:var(--gold);font-size:1rem}
+.stars-row{margin-top:12px;font-size:.9rem;color:rgba(255,255,255,.65)}
 
 /* live class mockup */
 .hero-art{position:relative;display:flex;justify-content:center}
-.class-card{width:min(380px,86vw);background:rgba(255,255,255,.06);border:1px solid var(--linew);border-radius:24px;padding:18px;backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;z-index:2}
-.cc-top{display:flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:#fff;margin-bottom:14px}
-.live-dot{width:9px;height:9px;border-radius:50%;background:#ff5b5b;animation:pulse 1.6s infinite}
+.class-card{width:min(380px,86vw);background:rgba(255,255,255,.06);border:1px solid var(--linew);border-radius:24px;padding:18px;backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;z-index:2;animation:levitate 7s ease-in-out infinite}
+@keyframes levitate{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.cc-top{display:flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.12em;color:#fff;margin-bottom:14px}
+.live-dot{width:9px;height:9px;border-radius:50%;background:#ff5b5b;animation:pulse 1.6s infinite;flex:none}
+.rec{color:#ff8a8a;font-size:.72rem;letter-spacing:.14em}
 .cc-top span.t{margin-left:auto;color:rgba(255,255,255,.55);letter-spacing:.06em}
-.cc-main{background:linear-gradient(150deg,rgba(210,154,58,.16),rgba(255,255,255,.04) 60%);border:1px solid var(--linew);border-radius:16px;padding:26px 18px;text-align:center}
-.t-avatar{width:92px;height:92px;border-radius:50%;background:var(--goldsoft);border:2px solid var(--gold);margin:0 auto 12px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.t-avatar svg{width:64px;height:64px}
+.cc-main{background:linear-gradient(150deg,rgba(210,154,58,.16),rgba(255,255,255,.04) 60%);border:1px solid var(--linew);border-radius:16px;padding:24px 18px;text-align:center}
+.t-avatar{width:88px;height:88px;border-radius:50%;background:var(--goldsoft);border:2px solid var(--gold);margin:0 auto 12px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.t-avatar svg{width:60px;height:60px}
 .t-name{font-family:var(--serif);font-size:1.25rem;font-weight:700}
 .t-sub{font-size:.8rem;color:rgba(255,255,255,.65);margin-top:2px}
-.eq{display:flex;align-items:center;justify-content:center;gap:4px;height:30px;margin-top:14px}
+.eq{display:flex;align-items:center;justify-content:center;gap:4px;height:28px;margin-top:12px}
 .eq i{width:5px;border-radius:3px;background:var(--gold);height:10px;animation:eq 1s ease-in-out infinite alternate}
 .eq i:nth-child(2){animation-delay:.1s}.eq i:nth-child(3){animation-delay:.2s}.eq i:nth-child(4){animation-delay:.3s}.eq i:nth-child(5){animation-delay:.4s}.eq i:nth-child(6){animation-delay:.5s}.eq i:nth-child(7){animation-delay:.6s}.eq i:nth-child(8){animation-delay:.7s}.eq i:nth-child(9){animation-delay:.8s}
-@keyframes eq{from{height:8px}to{height:28px}}
+@keyframes eq{from{height:8px}to{height:26px}}
+.wb{margin-top:14px;background:rgba(255,255,255,.94);border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:12px}
+.wb .lbl{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);flex:none}
+.wb .letters{font-family:var(--ar);font-size:1.7rem;color:var(--navy);letter-spacing:.3em;line-height:1}
+.wb .stroke{flex:1;height:3px;border-radius:2px;background:rgba(18,46,85,.12);position:relative;overflow:hidden}
+.wb .stroke::after{content:'';position:absolute;top:0;bottom:0;width:40%;background:var(--gold);animation:trace 2.6s ease-in-out infinite}
+@keyframes trace{0%{left:-40%}60%,100%{left:100%}}
 .cc-bottom{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
 .cc-bottom .stu{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid var(--linew);display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800;color:rgba(255,255,255,.7)}
 .cc-bottom .end{width:44px;height:44px;border-radius:50%;background:#e5484d;display:flex;align-items:center;justify-content:center}
@@ -115,47 +152,118 @@ h1 em{font-style:italic;color:var(--gold)}
 .chip.f3{bottom:-14px;left:6%;animation-delay:2.2s}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 
-/* ---------- stats ---------- */
+/* stats */
 .stats{background:var(--gold);padding:40px 0}
 .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
 .stat b{display:block;font-family:var(--serif);font-weight:800;font-size:2.7rem;line-height:1;color:var(--navy2)}
 .stat span{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(11,33,64,.75)}
 
-/* ---------- marquee ---------- */
-.marquee{background:var(--navy);color:rgba(255,255,255,.85);padding:16px 0;overflow:hidden;border-top:1px solid var(--linew);border-bottom:1px solid var(--linew)}
-.mq-track{display:flex;gap:48px;width:max-content;animation:mq 26s linear infinite;font-size:.85rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+/* marquee */
+.marquee{background:var(--navy);color:rgba(255,255,255,.85);padding:15px 0;overflow:hidden}
+.mq-track{display:flex;gap:48px;width:max-content;animation:mq 30s linear infinite;font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
 .mq-track span{display:flex;align-items:center;gap:48px}
 .mq-track i{color:var(--gold);font-style:normal}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* ---------- section heads ---------- */
+/* section heads */
 .eyebrow{font-size:.74rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);margin-bottom:12px}
 h2{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,4vw,2.8rem);line-height:1.12;margin-bottom:14px}
 h2 em{font-style:italic;color:var(--gold2)}
-.sec-head{max-width:640px;margin-bottom:48px}
+.sec-head{max-width:660px;margin-bottom:44px}
 .sec-head p{color:var(--muted)}
-.center{text-align:center;margin-left:auto;margin-right:auto}
+.center{margin-left:auto;margin-right:auto;text-align:center}
 
-/* ---------- why us (icon cards) ---------- */n.why{background:var(--paper)}
+/* picker */
+.pick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}
+.pick-card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:26px 20px;text-align:center;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s;font-family:inherit}
+.pick-card:hover{transform:translateY(-5px);border-color:rgba(210,154,58,.6)}
+.pick-card[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 14px 34px rgba(210,154,58,.22);background:#fffdf6}
+.pick-card .wico{margin:0 auto 12px}
+.pick-card h3{font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:4px}
+.pick-card p{font-size:.85rem;color:var(--muted)}
+.pick-unsure{text-align:center;margin:4px 0 26px}
+.pick-unsure button{background:none;border:none;color:var(--gold2);font-weight:800;font-size:.95rem;cursor:pointer;text-decoration:underline;text-underline-offset:4px;font-family:inherit}
+.pick-result{background:#fff;border:2px dashed rgba(18,46,85,.25);border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;transition:border-color .3s,box-shadow .3s}
+.pick-result.on{border:2px solid var(--gold);box-shadow:0 18px 44px rgba(210,154,58,.18)}
+.pick-result .pr-tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--goldsoft);color:var(--gold2);border-radius:999px;padding:6px 14px;margin-bottom:8px}
+.pick-result h3{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.pick-result p{color:var(--muted);font-size:.98rem}
+
+/* lead magnet */
+.leadmag{background:linear-gradient(135deg,var(--navy2),var(--navy3));color:#fff;border-radius:26px;padding:48px 44px;display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;position:relative;overflow:hidden}
+.leadmag::before{content:'';position:absolute;top:-80px;right:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(210,154,58,.4),transparent 70%)}
+.leadmag .eyebrow{color:var(--gold)}
+.leadmag h2{color:#fff}
+.leadmag p{color:rgba(255,255,255,.82)}
+.lm-points{list-style:none;margin-top:16px}
+.lm-points li{display:flex;gap:10px;align-items:center;padding:7px 0;font-weight:600;font-size:.96rem}
+.lm-points b{color:var(--gold)}
+.lm-side{text-align:center;position:relative;z-index:2}
+.lm-side .m-sub{font-size:.82rem;color:rgba(255,255,255,.65);margin-top:12px}
+
+/* why us */
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.wcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.wcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px;transition:transform .25s,box-shadow .25s,border-color .25s}
 .wcard:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(18,46,85,.12);border-color:rgba(210,154,58,.5)}
 .wico{width:52px;height:52px;border-radius:14px;background:var(--goldsoft);color:var(--gold2);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
 .wico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wcard h3{font-family:var(--serif);font-size:1.3rem;font-weight:700;margin-bottom:6px}
+.wcard h3{font-family:var(--serif);font-size:1.3rem;font-weight:700;margin-bottom:6px;color:var(--navy)}
 .wcard p{font-size:.94rem;color:var(--muted)}
 
-/* ---------- journey ---------- */
-.journey{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* artifacts */
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.art{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 14px 34px rgba(18,46,85,.08);transition:transform .25s,box-shadow .25s}
+.art:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 24px 54px rgba(18,46,85,.16)}
+.art-k{font-size:.66rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.art-k::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.art h3{font-family:var(--serif);font-size:1.3rem;font-weight:700;color:var(--navy);margin-bottom:14px}
+.art p.note{font-size:.88rem;color:var(--muted);margin-top:14px}
+.ring-row{display:flex;align-items:center;gap:18px;margin-bottom:14px}
+.ring{width:84px;height:84px;flex:none}
+.ring .bgc{fill:none;stroke:rgba(18,46,85,.1);stroke-width:8}
+.ring .val{fill:none;stroke:var(--gold);stroke-width:8;stroke-linecap:round;stroke-dasharray:163.4;stroke-dashoffset:163.4;transform:rotate(-90deg);transform-origin:center;transition:stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1) .4s}
+.rv.in .ring .val{stroke-dashoffset:49}
+.ring-row b{font-family:var(--serif);font-size:1.6rem;color:var(--navy);display:block;line-height:1.1}
+.ring-row span{font-size:.8rem;color:var(--muted)}
+.pline{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink)}
+.pline:first-of-type{border-top:none}
+.pline .ok{color:var(--gold2);font-weight:800}
+.pline small{margin-left:auto;color:var(--muted);font-size:.78rem}
+.player{background:var(--navy2);border-radius:16px;padding:18px;color:#fff}
+.player .p-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.player .pbtn{width:44px;height:44px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;flex:none}
+.player .pbtn svg{width:16px;height:16px;fill:var(--navy2);margin-left:2px}
+.player b{font-size:.95rem;display:block}
+.player small{color:rgba(255,255,255,.6);font-size:.76rem}
+.player .dur{margin-left:auto;font-size:.78rem;color:rgba(255,255,255,.7);font-weight:700}
+.pwave{display:flex;align-items:flex-end;gap:3px;height:38px}
+.pwave i{flex:1;border-radius:2px;background:rgba(210,154,58,.55);min-height:6px}
+.pwave i:nth-child(odd){height:60%}.pwave i:nth-child(3n){height:90%}.pwave i:nth-child(4n){height:35%}.pwave i:nth-child(5n){height:75%}
+.viva li{list-style:none;display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-size:.93rem}
+.viva li:first-child{border-top:none}
+.viva .box{width:22px;height:22px;border-radius:7px;background:var(--gold);color:var(--navy2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;flex:none;margin-top:1px}
+
+/* journey */
 .jr{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
 .jr::before{content:'';position:absolute;top:31px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--gold),var(--navy))}
 .jstep{text-align:center;position:relative}
-.jstep .dot{width:62px;height:62px;border-radius:50%;background:#fff;border:2px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--serif);font-weight:800;font-size:1.3rem;position:relative;z-index:2;box-shadow:0 8px 20px rgba(210,154,58,.25)}
-.jstep h3{font-family:var(--serif);font-size:1.25rem;font-weight:700;margin-bottom:4px}
+.jstep .dot{width:62px;height:62px;border-radius:50%;background:#fff;border:2px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-family:var(--ar);font-weight:700;font-size:1.5rem;position:relative;z-index:2;box-shadow:0 8px 20px rgba(210,154,58,.25)}
+.jstep h3{font-family:var(--serif);font-size:1.25rem;font-weight:700;margin-bottom:4px;color:var(--navy)}
 .jstep p{font-size:.9rem;color:var(--muted);max-width:24em;margin:0 auto}
 
-/* ---------- voices (dark) ---------- */
-.dark{background:var(--navy2);color:#fff}
+/* teachers */
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px 26px;text-align:center;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tcard:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(18,46,85,.12);border-color:rgba(210,154,58,.5)}
+.tcard .avatar{width:88px;height:88px;margin:0 auto 14px;border-radius:50%;background:var(--goldsoft);border:2px solid var(--gold);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.tcard .avatar svg{width:58px;height:58px}
+.tcard h3{font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--navy)}
+.tcard .role{font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);margin:5px 0 10px}
+.tcard p{font-size:.9rem;color:var(--muted)}
+.t-note{text-align:center;margin-top:26px;font-size:.92rem;color:var(--muted)}
+
+/* voices */
+.dark{background:radial-gradient(800px 400px at 80% -20%,rgba(210,154,58,.22),transparent 60%),var(--navy2);color:#fff}
 .dark .eyebrow{color:var(--gold)}
 .dark .sec-head p{color:rgba(255,255,255,.72)}
 .voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -170,38 +278,76 @@ h2 em{font-style:italic;color:var(--gold2)}
 .voice-card p{font-size:.9rem;color:rgba(255,255,255,.68)}
 .voice-note{margin-top:26px;font-size:.9rem;color:rgba(255,255,255,.55)}
 
-/* ---------- courses ---------- */
+/* courses */
 .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.ccard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.ccard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,box-shadow .25s,border-color .25s}
 .ccard:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(18,46,85,.12);border-color:rgba(210,154,58,.5)}
 .ccard .wico{margin-bottom:2px}
-.ccard h3{font-family:var(--serif);font-size:1.28rem;font-weight:700}
+.ccard h3{font-family:var(--serif);font-size:1.28rem;font-weight:700;color:var(--navy)}
 .ccard p{font-size:.92rem;color:var(--muted);flex:1}
 .tag{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--goldsoft);color:var(--gold2);border-radius:999px;padding:6px 12px}
+.tag.hot{background:var(--gold);color:var(--navy2)}
 
-/* ---------- founder ---------- */
-.founder{background:var(--cream)}
+/* ladder */
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:end}
+.rung{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 20px;text-align:center;display:flex;flex-direction:column;justify-content:flex-end}
+.rung:nth-child(1){min-height:210px}
+.rung:nth-child(2){min-height:240px}
+.rung:nth-child(3){min-height:270px}
+.rung:nth-child(4){min-height:300px}
+.rung .lvl{font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.rung h3{font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--navy);margin:6px 0}
+.rung p{font-size:.84rem;color:var(--muted)}
+.rung .price{display:inline-block;margin-top:12px;font-weight:800;color:var(--navy);background:var(--goldsoft);border-radius:999px;padding:6px 14px;font-size:.84rem}
+.rung.hot{border:2px solid var(--gold);box-shadow:0 18px 40px rgba(210,154,58,.22);position:relative;z-index:2}
+.ladder-note{text-align:center;margin-top:26px;font-size:.92rem;color:var(--muted)}
+
+/* compare */
+.cmp-wrap{overflow-x:auto;border-radius:22px;box-shadow:0 18px 44px rgba(18,46,85,.1)}
+table.cmp{width:100%;min-width:560px;border-collapse:separate;border-spacing:0;background:#fff;border-radius:22px;overflow:hidden}
+.cmp th,.cmp td{padding:16px 20px;text-align:left;font-size:.95rem;border-bottom:1px solid var(--line)}
+.cmp thead th{background:var(--navy);color:#fff;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;border-bottom:none}
+.cmp thead th.us{background:var(--gold);color:var(--navy2)}
+.cmp td:first-child{font-weight:700;color:var(--navy)}
+.cmp .us{background:rgba(210,154,58,.1);font-weight:700;color:var(--navy)}
+.cmp .no{color:var(--muted)}
+.cmp .mk{font-weight:800;margin-right:8px}
+.cmp .mk.y{color:var(--gold2)}
+.cmp .mk.n{color:#b04a4a}
+.cmp-note{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center}
+
+/* founder */
 .founder figure{max-width:760px;margin:0 auto;text-align:center}
 .founder blockquote{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.4;font-weight:600;font-style:italic;color:var(--navy)}
 .founder blockquote::before{content:'\201C';color:var(--gold);font-size:3.6rem;line-height:0;vertical-align:-.32em;margin-right:8px}
 .founder figcaption{margin-top:24px;font-size:.95rem;color:var(--muted)}
 .founder figcaption b{display:block;color:var(--navy);font-size:1.05rem}
 
-/* ---------- steps ---------- */
+/* steps */
 .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
 .step{text-align:center}
 .step .snum{width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-weight:800;font-size:1.4rem;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 10px 24px rgba(18,46,85,.25)}
-.step h3{font-size:1.05rem;font-weight:800;margin-bottom:6px}
+.step h3{font-size:1.05rem;font-weight:800;margin-bottom:6px;color:var(--navy)}
 .step p{font-size:.9rem;color:var(--muted)}
 
-/* ---------- fees ---------- */
+/* micro cta */
+.microcta{text-align:center;margin-top:48px;padding-top:30px;border-top:1px dashed rgba(18,46,85,.25)}
+.microcta .m-line{font-family:var(--serif);font-size:1.4rem;font-weight:700;color:var(--navy);margin-bottom:14px}
+.microcta .m-sub{font-size:.82rem;color:var(--muted);margin-top:12px}
+
+/* fees */
 .fee-card{border:2px solid var(--navy);border-radius:26px;padding:56px 48px;max-width:780px;margin:0 auto;text-align:center;background:#fff;position:relative;overflow:hidden}
 .fee-card::before{content:'';position:absolute;top:-60px;right:-60px;width:180px;height:180px;border-radius:50%;background:var(--goldsoft)}
 .fee-card h2{margin-bottom:12px}
 .fee-card p{color:var(--muted);max-width:36em;margin:0 auto 28px;position:relative}
 .fee-badge{display:inline-block;background:var(--navy);color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;border-radius:999px;padding:8px 18px;margin-bottom:18px}
+.guarantee{display:flex;gap:14px;align-items:flex-start;background:var(--goldsoft);border:1px solid rgba(210,154,58,.4);border-radius:16px;padding:18px 20px;max-width:640px;margin:26px auto 0;text-align:left}
+.guarantee .shield{flex:none;width:40px;height:40px;border-radius:12px;background:var(--gold);color:var(--navy2);display:flex;align-items:center;justify-content:center}
+.guarantee .shield svg{width:20px;height:20px;stroke:var(--navy2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.guarantee b{color:var(--navy)}
+.guarantee p{font-size:.9rem;color:var(--ink);margin:0}
 
-/* ---------- faq ---------- */
+/* faq */
 .faq{max-width:760px}
 details{border-top:1px solid var(--line)}
 details:last-of-type{border-bottom:1px solid var(--line)}
@@ -211,15 +357,19 @@ summary::after{content:'+';position:absolute;right:8px;top:50%;transform:transla
 details[open] summary::after{content:'\2212'}
 details p{padding:0 0 22px;color:var(--muted);max-width:44em}
 
-/* ---------- final cta ---------- */
-.final{position:relative;text-align:center;background:radial-gradient(900px 480px at 50% -20%,rgba(210,154,58,.35),transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy));padding:110px 0}
+/* final cta */
+.final{position:relative;text-align:center;background:radial-gradient(900px 480px at 50% -20%,rgba(210,154,58,.35),transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy));padding:110px 0 150px;overflow:hidden}
 .final h2{font-size:clamp(2.6rem,5.4vw,3.9rem);color:#fff}
 .final h2 em{font-style:italic;color:var(--gold)}
 .final p{color:rgba(255,255,255,.78);margin:0 auto 32px;max-width:32em}
 .final .num{display:block;margin-top:24px;font-family:var(--serif);font-size:1.6rem;color:var(--gold);letter-spacing:.06em}
+.skyline{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:150px;opacity:.9;pointer-events:none}
+.tw{animation:tw 3s ease-in-out infinite}
+.tw2{animation-delay:1s}.tw3{animation-delay:2s}.tw4{animation-delay:1.5s}.tw5{animation-delay:.5s}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
 
-/* ---------- footer ---------- */
-footer{background:var(--navy2);color:rgba(255,255,255,.72);padding:56px 0 30px;border-top:1px solid var(--linew)}
+/* footer */
+footer{background:var(--navy2);color:rgba(255,255,255,.72);padding:56px 0 30px;border-top:1px solid var(--linew);margin-top:26px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:40px}
 footer h4{color:#fff;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
 footer a{color:rgba(255,255,255,.72);text-decoration:none;display:block;padding:4px 0}
@@ -227,20 +377,48 @@ footer a:hover{color:var(--gold)}
 .foot-brand{font-family:var(--serif);font-size:1.4rem;color:#fff;font-weight:700;margin-bottom:10px}
 .foot-bottom{border-top:1px solid var(--linew);padding-top:22px;font-size:.84rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-/* ---------- floating whatsapp ---------- */
+/* floating whatsapp + tip */
 .wa-float{position:fixed;bottom:22px;right:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.3);z-index:60;transition:transform .2s}
 .wa-float:hover{transform:scale(1.08)}
 .wa-float::before{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.5);animation:pulse 2s infinite}
 .wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-tip{position:fixed;right:94px;bottom:32px;background:#fff;color:var(--navy);font-weight:700;font-size:.85rem;padding:12px 16px;border-radius:14px 14px 4px 14px;box-shadow:0 16px 40px rgba(18,46,85,.25);opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s;z-index:60;pointer-events:none;max-width:230px}
+.wa-tip.show{opacity:1;transform:none}
 
-/* ---------- reveal ---------- */
+/* sticky mobile cta */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,248,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.sticky-cta.show{transform:none}
+.sb-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 10px;border-radius:999px;font-weight:800;font-size:.92rem;text-decoration:none}
+.sb-gold{background:var(--gold);color:var(--navy2);box-shadow:0 8px 20px rgba(210,154,58,.35)}
+.sb-gold.pulse{animation:spulse 1s ease-in-out 3}
+@keyframes spulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.sb-line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+
+/* exit modal */
+.exit-wrap{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:rgba(7,20,40,.72);backdrop-filter:blur(4px);padding:20px}
+.exit-wrap.show{display:flex}
+.exit-card{background:#fff;border-radius:26px;max-width:520px;width:100%;padding:46px 38px;text-align:center;position:relative;box-shadow:0 40px 90px rgba(0,0,0,.4);animation:pop .35s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.exit-x{position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--muted);line-height:1}
+.exit-card .big{font-family:var(--serif);font-size:1.9rem;font-weight:800;color:var(--navy);margin:8px 0 10px;line-height:1.2}
+.exit-card .big em{color:var(--gold2);font-style:italic}
+.exit-card p{color:var(--muted);margin-bottom:24px}
+.exit-fine{font-size:.78rem;color:var(--muted);margin-top:14px}
+.exit-no{background:none;border:none;margin-top:14px;color:var(--muted);font-size:.85rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-family:inherit}
+
+/* reveal */
 .rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.spin,.eq i,.chip,.mq-track,.wa-float::before{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero::before,.orb,.eq i,.chip,.mq-track,.wa-float::before,.class-card,.wb .stroke::after,.tw,.btn-gold::after{animation:none}.ring .val{transition:none;stroke-dashoffset:49}html{scroll-behavior:auto}}
 
 @media (max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:52px}
-  .why-grid,.course-grid,.voice-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.course-grid,.voice-grid,.t-grid{grid-template-columns:repeat(2,1fr)}
+  .art-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+  .pick-grid{grid-template-columns:repeat(2,1fr)}
+  .ladder{grid-template-columns:repeat(2,1fr)}
+  .rung{min-height:auto!important}
+  .leadmag{grid-template-columns:1fr;padding:40px 28px}
   .jr{grid-template-columns:1fr;gap:34px}
   .jr::before{display:none}
   .steps-grid{grid-template-columns:repeat(2,1fr)}
@@ -249,30 +427,43 @@ footer a:hover{color:var(--gold)}
   .nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:20px 24px;gap:18px}
   .nav-links.open{display:flex}
   .chip.f1{left:2px}.chip.f2{right:2px}
+  .pick-result{grid-template-columns:1fr}
+  .sticky-cta{display:flex}
+  .wa-float{bottom:88px}
+  .wa-tip{bottom:98px}
 }
 @media (max-width:620px){
-  section{padding:64px 0}
-  .hero{padding:72px 0}
-  .why-grid,.course-grid,.voice-grid,.steps-grid,.stats-grid{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .hero{padding:64px 0 80px}
+  .why-grid,.course-grid,.voice-grid,.steps-grid,.stats-grid,.pick-grid,.t-grid,.ladder{grid-template-columns:1fr}
   .stats-grid{gap:26px}
   .fee-card{padding:40px 24px}
   .foot-grid{grid-template-columns:1fr}
   .brand{font-size:1.05rem}
+  .card-sec{margin-top:14px}
+  .final{padding:80px 0 130px}
+  .topbar{font-size:.74rem;padding:9px 38px}
 }
 </style>
 </head>
 <body>
 
+<div id="sbar" aria-hidden="true"></div>
+
+<!-- EDITABLE-1: yeh claim apne haqeeqat ke mutabiq check/change karein -->
+<div class="topbar" id="topbar">
+  This week's <b>free demo slots are limited</b> — first come, first served.
+  <button id="topbarX" aria-label="Dismiss">&times;</button>
+</div>
+
 <header>
   <div class="wrap nav">
-    <a class="logo-wrap" href="#top">
-      <!-- Asli logo: 'logo.jpeg' isi folder mein rakhein -->
-      <img class="logo-img" src="logo.jpeg" alt="Noor ul Iman Islamic Institute logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <svg class="logo-mark" style="display:none" viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M32 3C17 3 8 15 8 30v28h48V30C56 15 47 3 32 3z" fill="#fff" stroke="#122e55" stroke-width="3"/>
-        <path d="M32 14c5 6 8 10 8 16a8 8 0 1 1-16 0c0-6 3-10 8-16z" fill="#d29a3a"/>
-        <path d="M14 50c5-4 12-6 18-6s13 2 18 6" fill="none" stroke="#122e55" stroke-width="3" stroke-linecap="round"/>
-        <path d="M18 44l14-8 14 8" fill="none" stroke="#d29a3a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <a class="logo-wrap" href="#top" aria-label="Noor ul Iman Islamic Institute — home">
+      <svg class="logo-mark" viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+        <path d="M32 3C18 3 9 14 9 29v29h46V29C55 14 46 3 32 3z" fill="#122e55"/>
+        <path d="M32 8c-11 0-18 10-18 21v24h36V29c0-11-7-21-18-21z" fill="#ffffff"/>
+        <path d="M32 15c4.5 5.5 7 9 7 13.5a7 7 0 1 1-14 0C25 24 27.5 20.5 32 15z" fill="#d29a3a"/>
+        <path d="M32 44c-5-3-10-4-15-4v7c5 0 10 1 15 4 5-3 10-4 15-4v-7c-5 0-10 1-15 4z" fill="#122e55"/>
       </svg>
       <span class="brand">Noor ul Iman<span>Islamic Institute</span></span>
     </a>
@@ -282,8 +473,8 @@ footer a:hover{color:var(--gold)}
       <a href="#courses">Courses</a>
       <a href="#fees">Fees</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-gold" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
-        <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+      <a class="btn btn-gold" data-cta="nav-demo" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
+        <svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
         Free Demo Class
       </a>
     </nav>
@@ -293,31 +484,37 @@ footer a:hover{color:var(--gold)}
 
 <main id="top">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero pattern">
+  <!-- ============ HERO (headline A/B: ?v=2 par variant B) ============ -->
+  <section class="hero">
+    <div class="orb o1"></div><div class="orb o2"></div>
     <div class="wrap hero-grid">
       <div>
         <div class="bismillah" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
         <div class="pill"><i></i> Teaching the Quran since 2021</div>
-        <h1>Light up your home with the <em>Noor</em> of the Quran.</h1>
-        <p class="lead">Live one-to-one classes, a teacher who hears every letter, and lessons your child can replay forever. Girls and mothers learn with female teachers. Your first class is free.</p>
+        <h1 id="h1">Light up your home with the <em>Noor</em> of the Quran.</h1>
+        <p class="lead">Live one-to-one classes, a teacher who hears every letter, and lessons your child can replay forever. Girls and mothers learn with female teachers. Your first lesson is free.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
-            <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+          <a class="btn btn-gold" data-cta="hero-demo" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
+            <svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
             Book your free demo
           </a>
-          <a class="btn btn-l" href="#courses">Explore courses</a>
+          <a class="btn btn-l" href="#lesson">Try one free lesson</a>
         </div>
-        <div class="stars-row"><span class="stars">★★★★★</span> Families across the US, UK, Canada &amp; Australia</div>
+        <div class="trust-row">
+          <span><b>✓</b> 100% free demo</span>
+          <span><b>✓</b> No card required</span>
+          <span><b>✓</b> Reply within 24 hours</span>
+        </div>
+        <div class="stars-row">Trusted by families across the US, UK, Canada &amp; Australia</div>
       </div>
 
       <div class="hero-art">
         <div class="chip f1"><b>✓</b> Female teachers</div>
         <div class="class-card">
-          <div class="cc-top"><span class="live-dot"></span> LIVE <span class="t">One-to-One Class</span></div>
+          <div class="cc-top"><span class="live-dot"></span> LIVE <span class="rec">● REC</span><span class="t">1-to-1</span></div>
           <div class="cc-main">
             <div class="t-avatar">
-              <svg viewBox="0 0 64 64" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
                 <circle cx="32" cy="24" r="11" fill="#122e55"/>
                 <path d="M13 62c0-12 8-20 19-20s19 8 19 20z" fill="#122e55"/>
                 <path d="M32 9c10 0 16 8 16 17 0 4-1 8-4 11" fill="none" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/>
@@ -327,10 +524,15 @@ footer a:hover{color:var(--gold)}
             <div class="t-sub">Quran &amp; Tajweed &middot; Live on camera</div>
             <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           </div>
+          <div class="wb">
+            <span class="lbl">Writing</span>
+            <span class="letters" dir="rtl">ا ب ت</span>
+            <span class="stroke" aria-hidden="true"></span>
+          </div>
           <div class="cc-bottom">
             <div class="stu">YOU</div>
-            <div class="mic"><svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zm7 10v2a7 7 0 0 1-14 0v-2h2v2a5 5 0 0 0 10 0v-2z"/></svg></div>
-            <div class="end"><svg viewBox="0 0 24 24"><path d="M12 9c-1.6 0-3.2.2-4.7.7v3.1c0 .4-.2.8-.5 1-.9.6-1.7 1.3-2.4 2.1-.3.3-.7.5-1.1.5H2.6c-.4 0-.7-.4-.6-.8C3.4 10.7 7.4 7 12 7s8.6 3.7 10 10.6c.1.4-.2.8-.6.8h-.7c-.4 0-.8-.2-1.1-.5-.7-.8-1.5-1.5-2.4-2.1-.3-.2-.5-.6-.5-1V9.7c-1.5-.5-3.1-.7-4.7-.7z"/></svg></div>
+            <div class="mic"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zm7 10v2a7 7 0 0 1-14 0v-2h2v2a5 5 0 0 0 10 0v-2z"/></svg></div>
+            <div class="end"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 9c-1.6 0-3.2.2-4.7.7v3.1c0 .4-.2.8-.5 1-.9.6-1.7 1.3-2.4 2.1-.3.3-.7.5-1.1.5H2.6c-.4 0-.7-.4-.6-.8C3.4 10.7 7.4 7 12 7s8.6 3.7 10 10.6c.1.4-.2.8-.6.8h-.7c-.4 0-.8-.2-1.1-.5-.7-.8-1.5-1.5-2.4-2.1-.3-.2-.5-.6-.5-1V9.7c-1.5-.5-3.1-.7-4.7-.7z"/></svg></div>
           </div>
         </div>
         <div class="chip f2"><b>✓</b> Free demo class</div>
@@ -352,13 +554,82 @@ footer a:hover{color:var(--gold)}
   <!-- ============ MARQUEE ============ -->
   <div class="marquee" aria-hidden="true">
     <div class="mq-track">
-      <span>USA <i>✦</i> United Kingdom <i>✦</i> Canada <i>✦</i> Australia <i>✦</i> Families around the world <i>✦</i> Class times set to your time zone <i>✦</i></span>
-      <span>USA <i>✦</i> United Kingdom <i>✦</i> Canada <i>✦</i> Australia <i>✦</i> Families around the world <i>✦</i> Class times set to your time zone <i>✦</i></span>
+      <span>🇺🇸 USA <i>✦</i> 🇬🇧 United Kingdom <i>✦</i> 🇨🇦 Canada <i>✦</i> 🇦🇺 Australia <i>✦</i> 🇦🇪 UAE <i>✦</i> Class times set to your time zone <i>✦</i></span>
+      <span>🇺🇸 USA <i>✦</i> 🇬🇧 United Kingdom <i>✦</i> 🇨🇦 Canada <i>✦</i> 🇦🇺 Australia <i>✦</i> 🇦🇪 UAE <i>✦</i> Class times set to your time zone <i>✦</i></span>
     </div>
   </div>
 
+  <!-- ============ PICKER ============ -->
+  <section id="pick" class="card-sec bg-cream">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <div class="eyebrow">Find your path</div>
+        <h2>Who is learning <em>today?</em></h2>
+        <p>Tap one. We will show the recommended path and open WhatsApp with your message already written.</p>
+      </div>
+      <div class="pick-grid">
+        <button class="pick-card rv" data-pick="daughter" aria-pressed="false">
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M12 13l-5 8h10z"/></svg></div>
+          <h3>My daughter</h3>
+          <p>Little girls learn with caring female teachers.</p>
+        </button>
+        <button class="pick-card rv" data-pick="son" aria-pressed="false">
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></div>
+          <h3>My son</h3>
+          <p>Boys learn with a qualified male Qari.</p>
+        </button>
+        <button class="pick-card rv" data-pick="sister" aria-pressed="false">
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="M6.5 10a5.5 5.5 0 0 1 11 0"/></svg></div>
+          <h3>Myself (sister)</h3>
+          <p>Mothers and sisters, in a comfortable setting.</p>
+        </button>
+        <button class="pick-card rv" data-pick="brother" aria-pressed="false">
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="M9 4h6"/></svg></div>
+          <h3>Myself (brother)</h3>
+          <p>Men learn one-to-one with a qualified Qari.</p>
+        </button>
+      </div>
+      <div class="pick-unsure rv">
+        <button data-pick="unsure">Not sure yet? Tap here and we will guide you.</button>
+      </div>
+      <div class="pick-result rv" id="pickResult" aria-live="polite">
+        <div>
+          <span class="pr-tag" id="prTag">Your path</span>
+          <h3 id="prTitle">Tap a card above</h3>
+          <p id="prPath">We will show the recommended course path here, and your WhatsApp message will be written for you.</p>
+        </div>
+        <a class="btn btn-gold" data-cta="picker" id="prBtn" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">Book this free demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEAD MAGNET: ONE FREE LESSON ============ -->
+  <section id="lesson" class="card-sec bg-white" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="leadmag rv">
+        <div>
+          <div class="eyebrow">Still deciding?</div>
+          <h2>Take one free lesson first.</h2>
+          <p>You don't have to commit to a course to meet us. Take a single complete lesson — free — and see exactly how we teach before you decide anything.</p>
+          <ul class="lm-points">
+            <li><b>✓</b> A full lesson, not a sales call</li>
+            <li><b>✓</b> With a real teacher, live on camera</li>
+            <li><b>✓</b> No card, no commitment, nothing to pay</li>
+          </ul>
+        </div>
+        <div class="lm-side">
+          <a class="btn btn-gold" data-cta="free-lesson" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20want%20my%20free%20first%20lesson%2C%20please." target="_blank" rel="noopener">
+            <svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+            Get my free lesson
+          </a>
+          <div class="m-sub">Replies within 24 hours &middot; 3000+ students taught</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ WHY US ============ -->
-  <section id="why">
+  <section id="why" class="card-sec bg-white">
     <div class="wrap">
       <div class="sec-head rv">
         <div class="eyebrow">Why families stay</div>
@@ -367,43 +638,105 @@ footer a:hover{color:var(--gold)}
       </div>
       <div class="why-grid">
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
           <h3>Live one-to-one</h3>
           <p>A teacher who hears every letter and corrects it in the same moment. No group noise.</p>
         </div>
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
           <h3>Female teachers</h3>
           <p>Girls, mothers and children learn with qualified female teachers, in comfort and hijab-friendly settings.</p>
         </div>
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><polygon points="10 8 16 12 10 16 10 8"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><polygon points="10 8 16 12 10 16 10 8"/><circle cx="12" cy="12" r="9"/></svg></div>
           <h3>Recorded lessons</h3>
           <p>Every topic recorded. Miss a class or forget a rule? Replay it anytime, at your own pace.</p>
         </div>
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
           <h3>Your time zone</h3>
           <p>Morning in London, evening in Sydney. Class times are built around your family's routine.</p>
         </div>
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10"/><path d="M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10"/><path d="M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></svg></div>
           <h3>Viva &amp; revision</h3>
           <p>Students are heard and tested regularly, with written practice, so nothing slips quietly behind.</p>
         </div>
         <div class="wcard rv">
-          <div class="wico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
           <h3>Your language</h3>
           <p>Teachers speak Urdu, English and Arabic, so your child learns in the language they think in.</p>
         </div>
+      </div>
+      <div class="microcta rv">
+        <div class="m-line">See it for yourself — free.</div>
+        <a class="btn btn-gold" data-cta="micro-why" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">Book a free demo on WhatsApp</a>
+        <div class="m-sub">Free &middot; No card &middot; Reply within 24 hours &middot; 3000+ students taught</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ARTIFACTS (PROOF) ============ -->
+  <section class="card-sec bg-cream">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="eyebrow">Proof, not promises</div>
+        <h2>This is what a week with us <em>looks like</em></h2>
+        <p>Heard, written, recorded, checked. Here is the paperwork of real learning.</p>
+      </div>
+      <div class="art-grid">
+        <div class="art rv">
+          <div class="art-k">Progress report</div>
+          <h3>Fatima &middot; Age 9</h3>
+          <div class="ring-row">
+            <svg class="ring" viewBox="0 0 64 64" width="84" height="84" aria-hidden="true">
+              <circle class="bgc" cx="32" cy="32" r="26"/>
+              <circle class="val" cx="32" cy="32" r="26"/>
+            </svg>
+            <div><b>70%</b><span>of Nazra course complete</span></div>
+          </div>
+          <div class="pline"><span class="ok">✓</span> Nazra <small>Juz 2 started</small></div>
+          <div class="pline"><span class="ok">✓</span> Tajweed <small>Madd rules</small></div>
+          <div class="pline"><span class="ok">✓</span> Viva <small>Grade A</small></div>
+          <p class="note">Updated after every viva, shared with parents.</p>
+        </div>
+        <div class="art rv">
+          <div class="art-k">Lesson recording</div>
+          <h3>Replay any lesson</h3>
+          <div class="player">
+            <div class="p-top">
+              <div class="pbtn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
+              <div><b>Lesson 14 &middot; Idghaam</b><small>Tajweed course &middot; recorded live</small></div>
+              <span class="dur">12:40</span>
+            </div>
+            <div class="pwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <p class="note">Missed a class? Forgot a rule? The lesson is waiting, forever.</p>
+        </div>
+        <div class="art rv">
+          <div class="art-k">Today's viva</div>
+          <h3>Checked, every week</h3>
+          <ul class="viva">
+            <li><span class="box">✓</span> Recited Surah Al-Fatiha with Tajweed</li>
+            <li><span class="box">✓</span> Madd rules applied correctly</li>
+            <li><span class="box">✓</span> Written homework completed</li>
+            <li><span class="box">✓</span> New lesson assigned for tomorrow</li>
+          </ul>
+          <p class="note">Nothing slips quietly behind. Ever.</p>
+        </div>
+      </div>
+      <div class="microcta rv">
+        <div class="m-line">Your child's report could be next.</div>
+        <a class="btn btn-gold" data-cta="micro-proof" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">Start with a free demo</a>
+        <div class="m-sub">The demo is free. The report starts from lesson one.</div>
       </div>
     </div>
   </section>
 
   <!-- ============ JOURNEY ============ -->
-  <section class="journey">
+  <section class="card-sec bg-white">
     <div class="wrap">
-      <div class="sec-head center rv" style="text-align:center">
+      <div class="sec-head center rv">
         <div class="eyebrow">The journey</div>
         <h2>From the first letter to fluent recitation</h2>
       </div>
@@ -415,8 +748,41 @@ footer a:hover{color:var(--gold)}
     </div>
   </section>
 
+  <!-- ============ TEACHERS ============ -->
+  <section class="card-sec bg-cream">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <div class="eyebrow">Meet your teachers</div>
+        <h2>Qualified, patient, and <em>hand-picked</em></h2>
+        <p>Every teacher is chosen and trained by our founder personally. Not a marketplace. A team.</p>
+      </div>
+      <div class="t-grid">
+        <div class="tcard rv">
+          <div class="avatar"><svg viewBox="0 0 64 64" width="58" height="58" aria-hidden="true"><circle cx="32" cy="26" r="10" fill="#122e55"/><path d="M14 62c0-11 8-18 18-18s18 7 18 18z" fill="#122e55"/><path d="M32 8c11 0 18 9 18 19 0 5-2 9-5 12" fill="none" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/><path d="M32 8c-11 0-18 9-18 19 0 5 2 9 5 12" fill="none" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+          <h3>Your Qaida teacher</h3>
+          <div class="role">Female &middot; Beginners</div>
+          <p>Gentle and patient with young beginners — the first letters are in safe hands.</p>
+        </div>
+        <div class="tcard rv">
+          <div class="avatar"><svg viewBox="0 0 64 64" width="58" height="58" aria-hidden="true"><circle cx="32" cy="26" r="10" fill="#122e55"/><path d="M14 62c0-11 8-18 18-18s18 7 18 18z" fill="#122e55"/><path d="M32 8c11 0 18 9 18 19 0 5-2 9-5 12" fill="none" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/><path d="M32 8c-11 0-18 9-18 19 0 5 2 9 5 12" fill="none" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+          <h3>Your Tajweed teacher</h3>
+          <div class="role">Female &middot; Tajweed &amp; Hifz</div>
+          <p>For sisters and mothers who want precise, beautiful recitation and memorisation.</p>
+        </div>
+        <div class="tcard rv">
+          <div class="avatar"><svg viewBox="0 0 64 64" width="58" height="58" aria-hidden="true"><circle cx="32" cy="24" r="11" fill="#122e55"/><path d="M13 62c0-12 8-20 19-20s19 8 19 20z" fill="#122e55"/><path d="M22 20h20" stroke="#d29a3a" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+          <h3>Your Qari</h3>
+          <div class="role">Male &middot; Boys &amp; men</div>
+          <p>A qualified Qari for brothers and sons, one-to-one, at times that suit your family.</p>
+        </div>
+      </div>
+      <!-- EDITABLE-2: 'switch teachers any time' apni policy ke mutabiq confirm karein -->
+      <p class="t-note rv">You can request a different teacher at any time — the right fit matters more than anything.</p>
+    </div>
+  </section>
+
   <!-- ============ VOICE REVIEWS ============ -->
-  <section id="voices" class="dark pattern">
+  <section id="voices" class="dark pattern card-sec">
     <div class="wrap">
       <div class="sec-head rv">
         <div class="eyebrow">Voice reviews</div>
@@ -424,23 +790,23 @@ footer a:hover{color:var(--gold)}
         <p>A voice cannot be copied. Real students and parents, in their own words and their own voices, will play right here.</p>
       </div>
       <div class="voice-grid">
-        <!-- VOICE-SLOT 1: replace placeholder with <audio controls src="review-1.mp3"></audio> -->
+        <!-- VOICE-SLOT 1: placeholder ki jagah audio tag lagayen -->
         <div class="voice-card rv">
-          <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="play"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
           <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <h3>Student review</h3>
           <p>A student's original voice review will play here.</p>
         </div>
         <!-- VOICE-SLOT 2 -->
         <div class="voice-card rv">
-          <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="play"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
           <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <h3>Parent review</h3>
           <p>A parent's original voice review will play here.</p>
         </div>
         <!-- VOICE-SLOT 3 -->
         <div class="voice-card rv">
-          <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="play"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
           <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <h3>Student review</h3>
           <p>A student's original voice review will play here.</p>
@@ -451,43 +817,99 @@ footer a:hover{color:var(--gold)}
   </section>
 
   <!-- ============ COURSES ============ -->
-  <section id="courses">
+  <section id="courses" class="card-sec bg-white">
     <div class="wrap">
       <div class="sec-head rv">
         <div class="eyebrow">Courses</div>
         <h2>Find the right course, <em>today</em></h2>
       </div>
       <div class="course-grid">
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><h3>Noorani Qaida</h3><p>Arabic letters, sounds and joining, taught with patience from the very first letter.</p><span class="tag">Beginners &amp; kids</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Nazra — Quran Reading</h3><p>Fluent reading by looking, with Tajweed, from wherever you are now to the whole Quran.</p><span class="tag">After Qaida</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v4"/></svg></div><h3>Tajweed Course</h3><p>Correct pronunciation and the full rules of beautiful recitation, basic to advance.</p><span class="tag">All readers</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.7z"/></svg></div><h3>Namaz &amp; Masnoon Duas</h3><p>Salah step by step with the duas of prayer, plus the Prophet's ﷺ daily duas.</p><span class="tag">Kids &amp; new learners</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8l-6.2 3.2L7 14.2 2 9.3l6.9-1z"/></svg></div><h3>Surah Memorisation</h3><p>Surah Al-Kahf and Surah Al-Mulk, complete, with Tajweed, revision and a final check.</p><span class="tag">Set plan</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></div><h3>Asma ul Husna</h3><p>All 99 Names of Allah with meanings and reflection, in an order that makes them easy to keep.</p><span class="tag">Every learner</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h7"/></svg></div><h3>40 Ahadees &amp; Azkar</h3><p>Forty short authentic ahadees and the daily azkar of morning, evening and night.</p><span class="tag">Every age</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16.2 7.8l-2 6.3-6.4 2 2-6.3z"/></svg></div><h3>Seerah Lectures</h3><p>The life of the Prophet Muhammad ﷺ, lessons of character and patience for daily life.</p><span class="tag">Every age</span></div>
-        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div><h3>Teacher Training &amp; Video Editing</h3><p>For future teachers of the Quran, and for creators who want to share good content.</p><span class="tag">Skills</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><h3>Noorani Qaida</h3><p>Arabic letters, sounds and joining, taught with patience from the very first letter.</p><span class="tag hot">Start here</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Nazra — Quran Reading</h3><p>Fluent reading by looking, with Tajweed, from wherever you are now to the whole Quran.</p><span class="tag">After Qaida</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v4"/></svg></div><h3>Tajweed Course</h3><p>Correct pronunciation and the full rules of beautiful recitation, basic to advance.</p><span class="tag">All readers</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.7z"/></svg></div><h3>Namaz &amp; Masnoon Duas</h3><p>Salah step by step with the duas of prayer, plus the Prophet's ﷺ daily duas.</p><span class="tag">Kids &amp; new learners</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8l-6.2 3.2L7 14.2 2 9.3l6.9-1z"/></svg></div><h3>Surah Memorisation</h3><p>Surah Al-Kahf and Surah Al-Mulk, complete, with Tajweed, revision and a final check.</p><span class="tag">Set plan</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg></div><h3>Asma ul Husna</h3><p>All 99 Names of Allah with meanings and reflection, in an order that makes them easy to keep.</p><span class="tag">Every learner</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h7"/></svg></div><h3>40 Ahadees &amp; Azkar</h3><p>Forty short authentic ahadees and the daily azkar of morning, evening and night.</p><span class="tag">Every age</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M16.2 7.8l-2 6.3-6.4 2 2-6.3z"/></svg></div><h3>Seerah Lectures</h3><p>The life of the Prophet Muhammad ﷺ, lessons of character and patience for daily life.</p><span class="tag">Every age</span></div>
+        <div class="ccard rv"><div class="wico"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div><h3>Teacher Training &amp; Video Editing</h3><p>For future teachers of the Quran, and for creators who want to share good content.</p><span class="tag">Skills</span></div>
       </div>
-      <div style="text-align:center;margin-top:40px" class="rv">
-        <a class="btn btn-navy" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20want%20to%20know%20more%20about%20a%20course." target="_blank" rel="noopener">Ask about a course on WhatsApp</a>
+      <div class="microcta rv">
+        <div class="m-line">Not sure which course fits? Ask us — free.</div>
+        <a class="btn btn-navy" data-cta="micro-courses" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20Which%20course%20fits%20me%3F%20Please%20guide%20me." target="_blank" rel="noopener">Ask on WhatsApp</a>
+        <div class="m-sub">We reply within 24 hours &middot; No obligation</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VALUE LADDER ============ -->
+  <section class="card-sec bg-cream">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <div class="eyebrow">The path</div>
+        <h2>Start free. Climb as far as you <em>want.</em></h2>
+        <p>Every family begins at the bottom rung, free. Where you climb from there is entirely your choice.</p>
+      </div>
+      <div class="ladder">
+        <div class="rung rv"><span class="lvl">Step 1 &middot; Free</span><h3>Free demo lesson</h3><p>Meet your teacher, feel the class, decide later.</p><span class="price">Free</span></div>
+        <div class="rung rv"><span class="lvl">Step 2 &middot; Foundation</span><h3>Qaida &amp; Nazra</h3><p>From the first letters to fluent reading of the Quran.</p><span class="price">Ask fee plan</span></div>
+        <div class="rung hot rv"><span class="lvl">Step 3 &middot; Mastery</span><h3>Tajweed &amp; Hifz</h3><p>Beautiful, precise recitation and memorisation, checked by viva.</p><span class="price">Ask fee plan</span></div>
+        <div class="rung rv"><span class="lvl">Step 4 &middot; Give back</span><h3>Teacher training</h3><p>Become the teacher for the next generation.</p><span class="price">Ask fee plan</span></div>
+      </div>
+      <p class="ladder-note rv">Most families start at Step 1 and decide everything after they meet the teacher.</p>
+      <div class="microcta rv">
+        <div class="m-line">Step 1 costs nothing. Ever.</div>
+        <a class="btn btn-gold" data-cta="micro-ladder" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">Start at Step 1 — free</a>
+        <div class="m-sub">Free &middot; No card &middot; Reply within 24 hours</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPARE ============ -->
+  <section class="card-sec bg-white">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <div class="eyebrow">The difference</div>
+        <h2>What makes us <em>different</em></h2>
+      </div>
+      <div class="cmp-wrap rv">
+        <table class="cmp">
+          <thead>
+            <tr><th></th><th>Typical academy</th><th class="us">Noor ul Iman</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Class format</td><td class="no"><span class="mk n">✕</span>Group calls</td><td class="us"><span class="mk y">✓</span>Live one-to-one</td></tr>
+            <tr><td>Teachers for girls &amp; women</td><td class="no"><span class="mk n">✕</span>Whoever is free</td><td class="us"><span class="mk y">✓</span>Dedicated female teachers</td></tr>
+            <tr><td>Lesson recordings</td><td class="no"><span class="mk n">✕</span>Usually none</td><td class="us"><span class="mk y">✓</span>Every topic recorded</td></tr>
+            <tr><td>Progress checks</td><td class="no"><span class="mk n">✕</span>Rare</td><td class="us"><span class="mk y">✓</span>Regular viva + written work</td></tr>
+            <tr><td>Your language</td><td class="no"><span class="mk n">✕</span>One-size-fits-all</td><td class="us"><span class="mk y">✓</span>Urdu &middot; English &middot; Arabic</td></tr>
+            <tr><td>Demo class</td><td class="no"><span class="mk n">✕</span>Paid, or none</td><td class="us"><span class="mk y">✓</span>Completely free</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-note rv">A fair picture of how most online academies operate. Judge us on the right column.</p>
+      <div class="microcta rv">
+        <div class="m-line">Come see the difference yourself.</div>
+        <a class="btn btn-gold" data-cta="micro-compare" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">Book a free demo</a>
+        <div class="m-sub">Free &middot; No card &middot; Reply within 24 hours</div>
       </div>
     </div>
   </section>
 
   <!-- ============ FOUNDER ============ -->
-  <section class="founder">
+  <section class="card-sec bg-cream founder">
     <div class="wrap rv">
       <figure>
         <blockquote>Every class is one to one, every teacher is someone I trust, and parents are always welcome to sit in.</blockquote>
-        <figcaption><b>Areeba Tabassum</b>Founder &amp; CEO &middot; Teaching the Quran for 5 years</figcaption>
+        <figcaption><b>Areeba Tabassum</b><span style="display:block">Founder &amp; CEO &middot; Teaching the Quran for 5 years</span></figcaption>
       </figure>
     </div>
   </section>
 
   <!-- ============ STEPS ============ -->
-  <section id="start">
+  <section id="start" class="card-sec bg-white">
     <div class="wrap">
-      <div class="sec-head center rv" style="text-align:center">
+      <div class="sec-head center rv">
         <div class="eyebrow">Getting started</div>
         <h2>Four steps. One free message.</h2>
       </div>
@@ -504,10 +926,14 @@ footer a:hover{color:var(--gold)}
   <section id="fees" style="padding-top:0">
     <div class="wrap">
       <div class="fee-card rv">
-        <span class="fee-badge">First class free</span>
+        <span class="fee-badge">First lesson free</span>
         <h2>Simple, honest fees.</h2>
         <p>Fees depend on your course and how many classes you take each week, kept affordable for families in every country. Message us and we send the exact plan for your course and country. No hidden charges, ever.</p>
-        <a class="btn btn-gold" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20Please%20send%20me%20the%20fee%20plan." target="_blank" rel="noopener">Get your fee plan on WhatsApp</a>
+        <a class="btn btn-gold" data-cta="fees" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20Please%20send%20me%20the%20fee%20plan." target="_blank" rel="noopener">Get your fee plan on WhatsApp</a>
+        <div class="guarantee">
+          <div class="shield"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <p><b>Our promise:</b> if after the demo you don't feel the class is right for your family, simply say so — there is nothing to pay and no awkward follow-up. Ever.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -520,11 +946,15 @@ footer a:hover{color:var(--gold)}
         <h2>Questions parents ask us</h2>
       </div>
       <div class="faq rv">
-        <details open><summary>Is the first class really free?</summary><p>Yes. Your demo class is completely free. You decide after the demo whether to continue.</p></details>
+        <details open><summary>Is the first lesson really free?</summary><p>Yes. Your demo lesson is completely free. You decide after it whether to continue.</p></details>
         <details><summary>Who will teach my child?</summary><p>Girls, mothers and children are taught by female teachers. Boys and men are taught by a qualified Qari.</p></details>
+        <details><summary>What if my child is shy?</summary><p>One-to-one means no classmates watching. Shy students usually open up in the very first lesson.</p></details>
+        <details><summary>What if we miss a class?</summary><p>The lesson is recorded, and your teacher helps you catch up in the next class.</p></details>
+        <details><summary>Can I sit in my child's class?</summary><p>Yes. Parents are always welcome to sit in. We encourage it.</p></details>
+        <details><summary>What do we need for class?</summary><p>A phone, tablet or computer with internet. We guide you through the setup on WhatsApp.</p></details>
         <details><summary>Are classes live or recorded?</summary><p>Both. You learn live, one-to-one, and every topic is also recorded so you can revise anytime.</p></details>
         <details><summary>We live outside Pakistan. Can we join?</summary><p>Yes. Our students learn from the US, UK, Canada, Australia and more. Class times are set to your time zone.</p></details>
-        <details><summary>How do we start?</summary><p>Message us on WhatsApp at 0318 4400920. We reply within 24 hours and book your free demo.</p></details>
+        <details><summary>How do we start?</summary><p>Message us on WhatsApp at 0318 4400920. We reply within 24 hours and book your free lesson.</p></details>
       </div>
     </div>
   </section>
@@ -534,16 +964,26 @@ footer a:hover{color:var(--gold)}
     <div class="wrap rv">
       <div class="eyebrow" style="color:var(--gold)">Free demo class</div>
       <h2>Begin with <em>Bismillah.</em></h2>
-      <p>One message is all it takes. Tell us who is learning and when. We reply within 24 hours, and your first class is free.</p>
+      <p>One message is all it takes. Tell us who is learning and when. We reply within 24 hours, and your first lesson is free.</p>
       <div class="cta-row" style="justify-content:center">
-        <a class="btn btn-gold" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
-          <svg class="wa-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+        <a class="btn btn-gold" data-cta="final" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
+          <svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
           Book on WhatsApp
         </a>
       </div>
       <span class="num">0318 4400920</span>
       <!-- AYAT: jab aap chahein, yahan apni verified Quranic verse paste karein -->
     </div>
+    <svg class="skyline" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+      <circle class="tw" cx="140" cy="34" r="2" fill="#d29a3a"/>
+      <circle class="tw tw2" cx="320" cy="22" r="1.6" fill="#d29a3a"/>
+      <circle class="tw tw3" cx="520" cy="44" r="2" fill="#d29a3a"/>
+      <circle class="tw tw4" cx="960" cy="30" r="1.6" fill="#d29a3a"/>
+      <circle class="tw tw5" cx="1180" cy="40" r="2" fill="#d29a3a"/>
+      <circle class="tw tw2" cx="1330" cy="24" r="1.6" fill="#d29a3a"/>
+      <path d="M724 12a11 11 0 1 0 0 22 9 9 0 1 1 0-22z" fill="#d29a3a"/>
+      <path d="M0,150 V118 H60 V55 Q67,42 74,55 V118 H170 V105 Q225,68 280,105 V118 H430 V92 Q485,52 540,92 V118 H625 V62 Q720,8 815,62 V118 H900 V92 Q955,52 1010,92 V118 H1160 V105 Q1215,68 1270,105 V118 H1366 V55 Q1373,42 1380,55 V118 H1440 V150 Z" fill="rgba(7,20,40,.92)"/>
+    </svg>
   </section>
 
 </main>
@@ -561,6 +1001,7 @@ footer a:hover{color:var(--gold)}
         <a href="#voices">Voice reviews</a>
         <a href="#courses">Courses</a>
         <a href="#fees">Fees</a>
+        <a href="#faq">FAQ</a>
       </div>
       <div>
         <h4>Contact</h4>
@@ -575,9 +1016,31 @@ footer a:hover{color:var(--gold)}
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+<a class="wa-float" data-cta="float" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
 </a>
+<div class="wa-tip" id="waTip" role="status">Assalam o Alaikum! We reply within 24 hours. Ask us anything.</div>
+
+<div class="sticky-cta" id="stickyCta">
+  <a class="sb-btn sb-line" href="#courses">Courses</a>
+  <a class="sb-btn sb-gold" data-cta="sticky" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20would%20like%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noopener">
+    <svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.6 12.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.6-.3z"/></svg>
+    Free demo class
+  </a>
+</div>
+
+<!-- ============ EXIT POPUP ============ -->
+<div class="exit-wrap" id="exitWrap" role="dialog" aria-modal="true" aria-label="Free lesson offer">
+  <div class="exit-card">
+    <button class="exit-x" id="exitX" aria-label="Close">&times;</button>
+    <div class="eyebrow" style="color:var(--gold2)">Wait one moment</div>
+    <div class="big">Leaving without your <em>free lesson?</em></div>
+    <p>One complete lesson with a real teacher, free, on WhatsApp. No card, no commitment. If it's not for you, you've lost nothing.</p>
+    <a class="btn btn-gold" data-cta="exit-popup" href="https://wa.me/923184400920?text=Assalam%20o%20Alaikum!%20I%20want%20my%20free%20first%20lesson%2C%20please." target="_blank" rel="noopener">Claim my free lesson</a>
+    <div class="exit-fine">Replies within 24 hours &middot; 3000+ students taught</div>
+    <button class="exit-no" id="exitNo">No thanks, I'll manage</button>
+  </div>
+</div>
 
 <script>
 const btn=document.querySelector('.menu-btn'),links=document.getElementById('navLinks');
@@ -596,6 +1059,64 @@ const co=new IntersectionObserver(es=>es.forEach(e=>{
   requestAnimationFrame(step);
 }),{threshold:.4});
 document.querySelectorAll('.cnt').forEach(el=>co.observe(el));
+
+const sbar=document.getElementById('sbar'),sticky=document.getElementById('stickyCta');
+let tipShown=false,stuck=false;
+const onScroll=()=>{
+  const h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+  sbar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  if(h.scrollTop>500){sticky.classList.add('show');if(!stuck){stuck=true;const g=sticky.querySelector('.sb-gold');if(g)g.classList.add('pulse');}}
+  else sticky.classList.remove('show');
+  if(!tipShown&&h.scrollTop>700){tipShown=true;const tip=document.getElementById('waTip');tip.classList.add('show');setTimeout(()=>tip.classList.remove('show'),6000);}
+};
+addEventListener('scroll',onScroll,{passive:true});
+
+/* A/B headline test: link ke aakhir mein ?v=2 lagane par variant B dikhega */
+try{
+  if(new URLSearchParams(location.search).get('v')==='2'){
+    const h=document.getElementById('h1');
+    if(h)h.innerHTML='Watch your child recite with <em>confidence</em> in weeks.';
+  }
+}catch(e){}
+
+/* Exit intent: desktop par mouse bahar, mobile par 45s. WhatsApp click ho chuka ho to nahi. Ek dafa per visit. */
+let waClicked=false,exitShown=false;
+try{exitShown=sessionStorage.getItem('nui_exit')==='1'}catch(e){}
+document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>{waClicked=true}));
+const exitWrap=document.getElementById('exitWrap');
+function showExit(){
+  if(exitShown||waClicked||exitWrap.classList.contains('show'))return;
+  exitShown=true;try{sessionStorage.setItem('nui_exit','1')}catch(e){}
+  exitWrap.classList.add('show');
+}
+document.addEventListener('mouseout',e=>{if(!e.relatedTarget&&e.clientY<=0)showExit()});
+setTimeout(showExit,45000);
+const closeExit=()=>exitWrap.classList.remove('show');
+document.getElementById('exitX').addEventListener('click',closeExit);
+document.getElementById('exitNo').addEventListener('click',closeExit);
+exitWrap.addEventListener('click',e=>{if(e.target===exitWrap)closeExit()});
+
+/* topbar dismiss */
+document.getElementById('topbarX').addEventListener('click',()=>{document.getElementById('topbar').style.display='none'});
+
+const WA='https://wa.me/923184400920?text=';
+const picks={
+ daughter:{tag:'For your daughter',title:'A female teacher of her own',path:'She begins with Noorani Qaida, or Nazra if she can already read, one-to-one with a caring female teacher. You get a progress report after every viva.',msg:'Assalam%20o%20Alaikum!%20I%20want%20a%20free%20demo%20class%20for%20my%20daughter.'},
+ son:{tag:'For your son',title:'A qualified Qari of his own',path:'He begins with Noorani Qaida or Nazra, one-to-one with a qualified male Qari, with regular viva and recorded lessons for revision.',msg:'Assalam%20o%20Alaikum!%20I%20want%20a%20free%20demo%20class%20for%20my%20son.'},
+ sister:{tag:'For you, sister',title:'Your own female teacher',path:'Choose Qaida, Nazra, Tajweed, Namaz and Duas, or Hifz, and learn one-to-one with a female teacher at times that suit you.',msg:'Assalam%20o%20Alaikum!%20I%20am%20interested%20in%20a%20free%20demo%20class%20for%20myself%20(sister).'},
+ brother:{tag:'For you, brother',title:'Your own qualified Qari',path:'Choose your course and learn one-to-one with a qualified Qari, with class times set to your time zone.',msg:'Assalam%20o%20Alaikum!%20I%20am%20interested%20in%20a%20free%20demo%20class%20for%20myself%20(brother).'},
+ unsure:{tag:'Let us guide you',title:'We will help you choose',path:'Send one message, tell us who is learning and their level, and we will recommend the right course and teacher. The demo is free either way.',msg:'Assalam%20o%20Alaikum!%20I%20am%20not%20sure%20which%20course%20fits%20-%20please%20guide%20me.'}
+};
+document.querySelectorAll('.pick-card, .pick-unsure button').forEach(c=>c.addEventListener('click',()=>{
+  const k=c.dataset.pick;if(!k||!picks[k])return;
+  document.querySelectorAll('.pick-card').forEach(x=>x.setAttribute('aria-pressed',x.dataset.pick===k?'true':'false'));
+  const p=picks[k];
+  document.getElementById('prTag').textContent=p.tag;
+  document.getElementById('prTitle').textContent=p.title;
+  document.getElementById('prPath').textContent=p.path;
+  document.getElementById('prBtn').href=WA+p.msg;
+  document.getElementById('pickResult').classList.add('on');
+}));
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
