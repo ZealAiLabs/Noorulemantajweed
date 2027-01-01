@@ -1,0 +1,103 @@
+/* Night-to-Dawn continuous sunset scroll world (no WebGL required) */
+
+.noor-world {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: clip;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  /* Multi-phase atmospheric sky: Night (#020813) -> Sapphire Twilight (#0D2F59) -> Golden Horizon (#D9A05B) -> Dawn (#FBF6EC) */
+  --phase-twilight: clamp(0, calc(var(--world-progress) * 1.65), 1);
+  --phase-dawn: clamp(0, calc((var(--world-progress) - 0.56) / 0.44), 1);
+  background:
+    radial-gradient(
+      125% 68% at 50% calc(108% - var(--world-progress) * 76%),
+      color-mix(in srgb, #103563 calc((1 - var(--phase-dawn)) * 100%), #f4be6a calc(var(--phase-dawn) * 100%)) 0%,
+      transparent 66%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(
+        in srgb,
+        color-mix(in srgb, #020813 calc((1 - var(--phase-twilight)) * 100%), #082140 calc(var(--phase-twilight) * 100%)) calc((1 - var(--phase-dawn)) * 100%),
+        #dfe8f2 calc(var(--phase-dawn) * 100%)
+      ) 0%,
+      color-mix(
+        in srgb,
+        color-mix(in srgb, #041328 calc((1 - var(--phase-twilight)) * 100%), #0f325c calc(var(--phase-twilight) * 100%)) calc((1 - var(--phase-dawn)) * 100%),
+        #f2e6d3 calc(var(--phase-dawn) * 100%)
+      ) 50%,
+      color-mix(
+        in srgb,
+        color-mix(in srgb, #0a2444 calc((1 - var(--phase-twilight)) * 100%), #1e426c calc(var(--phase-twilight) * 100%)) calc((1 - var(--phase-dawn)) * 100%),
+        #fbf6ec calc(var(--phase-dawn) * 100%)
+      ) 100%
+    );
+  transition: color 180ms ease;
+}
+
+/* Smooth starlight veil in deep night that gently dissolves toward dawn */
+.noor-world__sky-stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-sky);
+  opacity: clamp(0, calc(1 - var(--world-progress) * 1.45), 0.72);
+  background-image:
+    radial-gradient(1px 1px at 14% 18%, rgba(245, 216, 158, 0.7) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 78% 12%, rgba(251, 247, 239, 0.65) 50%, transparent 100%),
+    radial-gradient(1px 1px at 31% 42%, rgba(245, 216, 158, 0.55) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 88% 36%, rgba(251, 247, 239, 0.5) 50%, transparent 100%),
+    radial-gradient(1px 1px at 62% 24%, rgba(245, 216, 158, 0.6) 50%, transparent 100%),
+    radial-gradient(1px 1px at 20% 72%, rgba(251, 247, 239, 0.4) 50%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 71% 64%, rgba(245, 216, 158, 0.48) 50%, transparent 100%);
+}
+
+/* Warm dawn aura rising along the bottom edge as progress nears 1 */
+.noor-world__dawn-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-sky);
+  opacity: clamp(0, calc((var(--world-progress) - 0.42) * 1.75), 1);
+  background: radial-gradient(
+    90% 55% at 50% 96%,
+    rgba(246, 198, 114, 0.42) 0%,
+    rgba(251, 247, 239, 0.85) 58%,
+    rgba(245, 235, 218, 0.96) 100%
+  );
+}
+
+/* Pond ripple feedback ring (Section 14) */
+@keyframes noor-pond-ripple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.85);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.15);
+    opacity: 0;
+  }
+}
+
+/* Gentle breathing flame animation */
+@keyframes noor-flame-breathe {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+    filter: drop-shadow(0 0 10px rgba(192, 124, 36, 0.42));
+  }
+  50% {
+    transform: scale(1.045) translateY(-1.5px);
+    filter: drop-shadow(0 0 18px rgba(230, 169, 78, 0.72));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

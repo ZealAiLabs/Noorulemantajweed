@@ -1,0 +1,53 @@
+.noor-sunburst {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.noor-sunburst__dial {
+  position: relative;
+  width: min(268px, 68vw);
+  aspect-ratio: 400 / 390;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  border-radius: 28px;
+}
+
+.noor-sunburst__dial:active {
+  cursor: grabbing;
+}
+
+.noor-sunburst__dial.is-breathing #layer-flame {
+  transform-origin: 200px 210px;
+  animation: noor-flame-breathe 3.6s ease-in-out infinite;
+}
+
+.noor-sunburst__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.noor-sunburst__hint {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(245, 216, 158, 0.78);
+}
+
+.noor-sunburst__preview-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.noor-sunburst__file-btn {
+  position: relative;
+  cursor: pointer;
+}

@@ -1,0 +1,70 @@
+.noor-twilight-portal {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  padding: 28px 18px 0;
+}
+
+@media (min-width: 768px) {
+  .noor-twilight-portal {
+    max-width: 580px;
+    padding: 36px 26px 0;
+  }
+}
+
+.noor-twilight-portal__rings {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.noor-twilight-portal__arch {
+  fill: none;
+}
+
+.noor-twilight-portal__arch--outer {
+  stroke: rgba(192, 124, 36, 0.28);
+  stroke-width: 1.5;
+}
+
+.noor-twilight-portal__arch--mid {
+  stroke: rgba(245, 216, 158, 0.36);
+  stroke-width: 1.4;
+}
+
+.noor-twilight-horizon {
+  width: 132px;
+  height: 66px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 1.5px solid rgba(245, 216, 158, 0.55);
+  overflow: hidden;
+}
+
+.noor-twilight-horizon__sun {
+  width: 84px;
+  height: 42px;
+  border-radius: 84px 84px 0 0;
+  background: radial-gradient(circle at 50% 100%, #f5d89e 0%, #c07c24 62%, transparent 100%);
+  opacity: 0.85;
+}
+
+.noor-scene-twilight__heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 5.2vw, 2.15rem);
+  font-weight: 600;
+  color: var(--brand-ivory);
+}
+
+.noor-scene-twilight__subline {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-gold-soft);
+}

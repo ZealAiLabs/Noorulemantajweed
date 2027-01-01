@@ -1,0 +1,18 @@
+.noor-flashlight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-flashlight);
+  opacity: 0.45;
+  background: radial-gradient(
+    240px circle at var(--lantern-x, 50%) var(--lantern-y, 38%),
+    rgba(245, 216, 158, 0.16) 0%,
+    rgba(192, 124, 36, 0.08) 42%,
+    transparent 74%
+  );
+  transition: opacity 280ms ease;
+}
+
+.noor-flashlight.is-active {
+  opacity: 0.95;
+}

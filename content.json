@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0.0",
+  "site": {
+    "name": "Noor ul Iman Islamic Institute",
+    "shortName": "Noor ul Iman",
+    "founder": "Areeba Tabassum",
+    "sinceYear": 2021,
+    "studentsTaught": "3000+ students taught",
+    "liveUrl": "https://zealailabs.github.io/Noorulemantajweed/",
+    "repo": "ZealAiLabs/Noorulemantajweed",
+    "colors": {
+      "navy": "#002850",
+      "gold": "#C07C24"
+    },
+    "seo": {
+      "title": "Noor ul Iman Islamic Institute — Live 1-to-1 Online Quran Classes",
+      "description": "Live one-to-one online Quran classes since 2021 with female teachers for girls, mothers and children and a qualified Qari for boys and men. 3000+ students taught. Book a free demo on WhatsApp.",
+      "ogImage": "og-banner.png"
+    }
+  },
+  "ownerFlags": {
+    "students3000Plus": true,
+    "parentsWelcomeInClass": true,
+    "surahMemorisationKahfMulk": true,
+    "teacherRepliesToWhatsAppRecording": true
+  },
+  "whatsapp": {
+    "numberDisplay": "+92 318 4400920",
+    "numberE164": "923184400920",
+    "baseUrl": "https://wa.me/923184400920?text=",
+    "defaultFallbackText": "Assalam o Alaikum, I want a free demo lesson",
+    "sendInstruction": "Then press send in WhatsApp",
+    "greetingTemplate": "Assalam o Alaikum, I want a free demo lesson at Noor ul Iman Islamic Institute."
+  },
+  "analytics": {
+    "measurementId": ""
+  },
+  "controls": {
+    "readModeLabel": "Aa",
+    "readModeAria": "Open read mode for full facts and transcripts",
+    "flameAria": "Noor control: playback, progress and WhatsApp",
+    "flamePlayLabel": "Play voice",
+    "flamePauseLabel": "Pause voice",
+    "flameChatLabel": "WhatsApp",
+    "previewBadge": "Owner preview"
+  },
+  "scenes": {
+    "night": {
+      "h1": "Live 1-to-1 Quran classes",
+      "beginCta": "Choose learner",
+      "demoCta": "Book free demo",
+      "hearWelcomeCta": "Hear welcome",
+      "hearReviewPrefix": "Hear",
+      "noAudioHint": "Tap below to begin",
+      "previewSimulateCta": "Test sunburst",
+      "previewStopCta": "Stop preview",
+      "previewFileLabel": "Load local voice clip",
+      "sunburstAria": "Swipe or use arrow keys to turn the sunburst rays",
+      "swipeHint": "Swipe rays"
+    },
+    "whoIsLearning": {
+      "heading": "Who is learning?",
+      "continueCta": "Continue",
+      "options": [
+        {
+          "id": "daughter",
+          "label": "Daughter",
+          "promptTerm": "my daughter",
+          "teacherTag": "Female teacher · 1-to-1",
+          "teacherFact": "Female teacher for girls, mothers and children",
+          "isChild": true
+        },
+        {
+          "id": "son",
+          "label": "Son",
+          "promptTerm": "my son",
+          "teacherTag": "Female teacher / Qari",
+          "teacherFact": "Female teachers for children; qualified Qari for boys and men",
+          "isChild": true
+        },
+        {
+          "id": "sister",
+          "label": "Me (sister)",
+          "promptTerm": "me (sister)",
+          "teacherTag": "Female teacher · 1-to-1",
+          "teacherFact": "Female teacher for girls, mothers and children",
+          "isChild": false
+        },
+        {
+          "id": "brother",
+          "label": "Me (brother)",
+          "promptTerm": "me (brother)",
+          "teacherTag": "Qualified Qari · 1-to-1",
+          "teacherFact": "Qualified Qari for boys and men",
+          "isChild": false
+        }
+      ]
+    },
+    "twilightArches": {
+      "heading": "3000+ students taught",
+      "subline": "Since 2021",
+      "ariaDescription": "Twilight arches with drifting Arabic letters leading toward dawn"
+    },
+    "dawn": {
+      "waitingChild": "This ray waits for your child",
+      "waitingAdult": "This ray waits for you",
+      "waitingNamedPrefix": "This ray waits for",
+      "namePlaceholder": "First name (optional)",
+      "nameInputAria": "Optional first name kept only on this device",
+      "namePrivacyNote": "Kept on your phone only",
+      "ctaButton": "Book free demo",
+      "rayLitLabel": "Ray lit"
+    }
+  },
+  "archLetters": {
+    "letters": [
+      "ا", "ب", "ت", "ث", "ج", "ح", "خ",
+      "د", "ذ", "ر", "ز", "س", "ش", "ص",
+      "ض", "ط", "ظ", "ع", "غ", "ف", "ق",
+      "ك", "ل", "م", "ن", "ه", "و", "ي"
+    ]
+  },
+  "audioClips": {
+    "founderWelcome": {
+      "id": "founder-welcome",
+      "speaker": "Areeba Tabassum",
+      "role": "Founder",
+      "label": "Founder's welcome",
+      "audioSrc": null,
+      "durationSeconds": null,
+      "waveform": [0.22, 0.45, 0.68, 0.54, 0.82, 0.61, 0.39, 0.74, 0.88, 0.52, 0.41, 0.65, 0.79, 0.48, 0.31, 0.57, 0.72, 0.44, 0.28, 0.19],
+      "transcript": "Assalam o Alaikum. Welcome to Noor ul Iman Islamic Institute. Upload the founder's real welcome recording to audio/raw and link it in content.json."
+    },
+    "learnerGreetings": {
+      "daughter": { "id": "greeting-daughter", "audioSrc": null, "transcript": "" },
+      "son": { "id": "greeting-son", "audioSrc": null, "transcript": "" },
+      "sister": { "id": "greeting-sister", "audioSrc": null, "transcript": "" },
+      "brother": { "id": "greeting-brother", "audioSrc": null, "transcript": "" }
+    },
+    "letterPairs": [],
+    "courses": {},
+    "chatAnswers": {}
+  },
+  "reviews": [],
+  "courses": [
+    {
+      "id": "noorani-qaida",
+      "name": "Noorani Qaida",
+      "note": "Foundational Arabic letters and pronunciation for beginners."
+    },
+    {
+      "id": "nazra",
+      "name": "Nazra",
+      "note": "Fluent Quran reading with live one-to-one correction."
+    },
+    {
+      "id": "tajweed",
+      "name": "Tajweed",
+      "note": "Rules of articulation and recitation applied directly on every line."
+    },
+    {
+      "id": "namaz-masnoon-duas",
+      "name": "Namaz & Masnoon Duas",
+      "note": "Daily prayers and authentic Prophetic supplications."
+    },
+    {
+      "id": "surah-memorisation",
+      "name": "Surah Memorisation",
+      "note": "Covers Surah Al-Kahf and Surah Al-Mulk."
+    },
+    {
+      "id": "asma-ul-husna",
+      "name": "Asma ul Husna",
+      "note": "Learning and reflecting on the Beautiful Names of Allah."
+    },
+    {
+      "id": "40-ahadees-azkar",
+      "name": "40 Ahadees & Azkar",
+      "note": "Selected prophetic narrations and daily remembrances."
+    },
+    {
+      "id": "seerah",
+      "name": "Seerah",
+      "note": "The life and character of the Prophet Muhammad (peace be upon him)."
+    },
+    {
+      "id": "teacher-training",
+      "name": "Teacher Training",
+      "note": "Guided preparation for teaching Quran with clarity and Tajweed."
+    }
+  ],
+  "whatsappBooking": {
+    "title": "Book a free demo lesson",
+    "subtitle": "Prepared for WhatsApp · no pressure",
+    "savedPrompt": "Continue your saved WhatsApp note?",
+    "resumeButton": "Resume",
+    "clearButton": "Clear",
+    "fields": {
+      "learnerLabel": "Who is learning",
+      "nameLabel": "First name (optional, local only)",
+      "namePlaceholder": "Optional",
+      "levelLabel": "Current level (optional)",
+      "levelOptions": [
+        "Not started yet",
+        "Knows Arabic letters",
+        "Reads Quran with mistakes",
+        "Reads well / Memorisation"
+      ],
+      "courseLabel": "Course (optional)",
+      "timeZoneLabel": "Your time zone",
+      "preferredTimeLabel": "Preferred time",
+      "preferredTimePlaceholder": "e.g. Weekdays after 5 PM",
+      "questionLabel": "Any question for the team",
+      "questionPlaceholder": "Ask about female teacher, fees, class days..."
+    },
+    "actions": {
+      "openWhatsApp": "Open WhatsApp",
+      "copyMessage": "Copy message",
+      "copyNumber": "Copy number",
+      "copiedFeedback": "Copied",
+      "close": "Close"
+    },
+    "messagePreviewLabel": "Your WhatsApp message"
+  },
+  "readMode": {
+    "title": "Noor ul Iman Islamic Institute",
+    "subtitle": "Complete institute facts & audio transcripts",
+    "closeLabel": "Close",
+    "sections": {
+      "factsTitle": "Institute Facts",
+      "coursesTitle": "Courses",
+      "faqTitle": "Fees & Questions",
+      "transcriptsTitle": "Voice Transcripts"
+    },
+    "facts": [
+      "Live one-to-one online Quran classes; every letter heard and corrected live.",
+      "Female teachers for girls, mothers and children; a qualified Qari for boys and men.",
+      "Lessons recorded for revision; regular viva and written practice.",
+      "Parents are welcome to sit in on classes.",
+      "A teacher will reply to a learner's recording sent on WhatsApp.",
+      "Teachers speak Urdu, English and Arabic.",
+      "Students in the US, UK, Canada, Australia and more; class times set to the student's time zone.",
+      "Teaching since 2021. Founder: Areeba Tabassum.",
+      "3000+ students taught.",
+      "A free demo lesson is available to get started on WhatsApp (+92 318 4400920)."
+    ],
+    "faqs": [
+      {
+        "question": "How do fees work?",
+        "answer": "Fees depend on the course and classes per week. The exact plan is shared directly on WhatsApp after understanding your needs."
+      },
+      {
+        "question": "Who teaches female students, children, boys and men?",
+        "answer": "Female teachers teach girls, mothers and children. A qualified Qari teaches boys and men."
+      },
+      {
+        "question": "Can parents observe classes?",
+        "answer": "Yes. Parents are welcome to sit in on classes."
+      },
+      {
+        "question": "What does Surah Memorisation cover?",
+        "answer": "Surah Memorisation covers Surah Al-Kahf and Surah Al-Mulk."
+      },
+      {
+        "question": "Can a learner share a practice recording?",
+        "answer": "Yes. A teacher will reply to a learner's recording sent on WhatsApp."
+      },
+      {
+        "question": "What languages and time zones are supported?",
+        "answer": "Teachers speak Urdu, English and Arabic, and class times are set to the student's time zone across the US, UK, Canada, Australia and beyond."
+      },
+      {
+        "question": "How are classes structured for revision?",
+        "answer": "Classes are live one-to-one, lessons are recorded for revision, and students have regular viva and written practice."
+      }
+    ],
+    "noReviewsText": "No published voice reviews yet. Verified voices with signed consent will appear here once uploaded."
+  }
+}

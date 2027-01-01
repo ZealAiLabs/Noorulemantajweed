@@ -1,0 +1,51 @@
+.noor-scene-dawn {
+  padding-bottom: 120px;
+}
+
+.noor-scene-dawn__emblem {
+  width: min(230px, 60vw);
+  aspect-ratio: 400 / 390;
+}
+
+.noor-scene-dawn__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.noor-scene-dawn__heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 5.4vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.18;
+  color: var(--brand-navy);
+  max-width: 16ch;
+}
+
+.noor-scene-dawn__controls {
+  width: 100%;
+  max-width: 300px;
+  display: grid;
+  gap: 12px;
+}
+
+.noor-scene-dawn__name-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid rgba(0, 40, 80, 0.25);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--brand-navy);
+  text-align: center;
+  font-size: 0.96rem;
+}
+
+.noor-scene-dawn__name-input::placeholder {
+  color: rgba(0, 40, 80, 0.56);
+}
+
+.noor-scene-dawn__cta {
+  width: 100%;
+}

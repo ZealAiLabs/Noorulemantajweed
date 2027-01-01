@@ -1,0 +1,87 @@
+.noor-scene-learner__heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 5.4vw, 2.2rem);
+  font-weight: 600;
+  color: var(--brand-ivory);
+}
+
+.noor-doorways {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 340px;
+}
+
+@media (min-width: 720px) {
+  .noor-doorways {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 480px;
+  }
+}
+
+.noor-doorway {
+  position: relative;
+  min-height: 118px;
+  padding: 26px 10px 14px;
+  border: none;
+  background: transparent;
+  color: var(--brand-ivory);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 180ms ease;
+}
+
+.noor-doorway:active {
+  transform: scale(0.96);
+}
+
+.noor-doorway__arch-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.noor-doorway__arch-bg path {
+  fill: rgba(0, 40, 80, 0.62);
+  stroke: rgba(192, 124, 36, 0.45);
+  stroke-width: 2.2;
+  transition: fill 200ms ease, stroke 200ms ease;
+}
+
+.noor-doorway.is-selected .noor-doorway__arch-bg path {
+  fill: rgba(192, 124, 36, 0.92);
+  stroke: #f5d89e;
+}
+
+.noor-doorway__label {
+  position: relative;
+  z-index: 2;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.noor-doorway.is-selected .noor-doorway__label {
+  color: #061322;
+  font-weight: 700;
+}
+
+.noor-scene-learner__tag {
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(192, 124, 36, 0.16);
+  border: 1px solid rgba(230, 169, 78, 0.42);
+  color: var(--brand-gold-soft);
+  font-size: 0.88rem;
+  font-weight: 600;
+}

@@ -1,0 +1,61 @@
+.noor-arch-letters {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-letters);
+  overflow: hidden;
+}
+
+.noor-arch-letters__wall {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 58px;
+}
+
+@media (min-width: 768px) {
+  .noor-arch-letters__wall {
+    width: 112px;
+  }
+}
+
+.noor-arch-letters__wall--left {
+  left: 0;
+}
+
+.noor-arch-letters__wall--right {
+  right: 0;
+}
+
+@keyframes noor-letter-drift {
+  0%, 100% {
+    margin-top: 0;
+  }
+  50% {
+    margin-top: -14px;
+  }
+}
+
+.noor-arch-letters__glyph {
+  position: absolute;
+  font-family: var(--font-arabic);
+  font-size: clamp(1.35rem, 3.6vw, 2.1rem);
+  line-height: 1;
+  color: color-mix(
+    in srgb,
+    rgba(245, 216, 158, 0.72) calc(100% - var(--world-progress) * 100%),
+    rgba(0, 40, 80, 0.36) calc(var(--world-progress) * 100%)
+  );
+  transition: opacity 120ms linear, transform 140ms ease, text-shadow 140ms ease;
+  animation: noor-letter-drift 11s ease-in-out infinite;
+  user-select: none;
+}
+
+.noor-arch-letters__glyph.is-lit {
+  color: #f5d89e;
+  text-shadow: 0 0 18px rgba(192, 124, 36, 0.92), 0 0 34px rgba(245, 216, 158, 0.52);
+}
+
+.noor-arch-letters.is-paused .noor-arch-letters__glyph {
+  animation-play-state: paused;
+}

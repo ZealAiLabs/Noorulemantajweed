@@ -1,0 +1,21 @@
+{
+  "name": "noor-ul-iman-v5-world",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Noor ul Iman Islamic Institute — Every Ray Is a Voice (Milestones 1 & 2)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/sync-content.mjs && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "node scripts/verify-site.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.2.0"
+  }
+}

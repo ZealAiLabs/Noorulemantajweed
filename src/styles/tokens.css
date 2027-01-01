@@ -1,0 +1,45 @@
+:root {
+  /* Official Noor ul Iman Brand Colours */
+  --brand-navy: #002850;
+  --brand-navy-deep: #020915;
+  --brand-navy-mid: #08203e;
+  --brand-gold: #c07c24;
+  --brand-gold-bright: #e6a94e;
+  --brand-gold-soft: #f5d89e;
+  --brand-ivory: #fbf7ef;
+  --brand-cream: #f4ebdc;
+
+  /* Scroll-driven progression [0 = Deep Night, 1 = Warm Dawn] */
+  --world-progress: 0;
+  --voice-energy: 0;
+
+  /* Dynamic atmospheric sky stops interpolated via color-mix in world.css */
+  --sky-top: #020813;
+  --sky-mid: #05162d;
+  --sky-horizon: #0c2647;
+  --surface-card: rgba(0, 40, 80, 0.52);
+  --surface-border: rgba(192, 124, 36, 0.34);
+  --text-primary: #fbf7ef;
+  --text-secondary: rgba(251, 247, 239, 0.78);
+  --arch-stroke: rgba(192, 124, 36, 0.42);
+  --arch-fill: rgba(0, 40, 80, 0.38);
+
+  /* Typography */
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-arabic: 'Traditional Arabic', 'Scheherazade New', 'Amiri', 'Noto Naskh Arabic', 'Geeza Pro', serif;
+
+  /* Layout & Touch targets (Section 14: >= 48px) */
+  --tap-min: 48px;
+  --scene-max-width: 960px;
+  --radius-pill: 9999px;
+  --radius-arch: 50% 50% 18px 18px / 36% 36% 18px 18px;
+
+  /* Z-index layers */
+  --z-sky: 0;
+  --z-letters: 2;
+  --z-flashlight: 4;
+  --z-content: 10;
+  --z-controls: 30;
+  --z-modal: 60;
+}

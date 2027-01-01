@@ -1,0 +1,19 @@
+.noor-scene-night {
+  padding-top: 76px;
+}
+
+.noor-scene-night__arch {
+  padding-top: 44px;
+}
+
+.noor-scene-night__h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 6.2vw, 2.55rem);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+  color: var(--brand-ivory);
+  text-shadow: 0 4px 20px rgba(0, 12, 28, 0.55);
+  max-width: 14ch;
+}

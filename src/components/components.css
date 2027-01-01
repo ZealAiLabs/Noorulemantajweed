@@ -1,0 +1,104 @@
+/* Shared component primitives: ArchFrame, ListenOrb, BlurText */
+
+.noor-arch-frame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 58px 26px 40px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .noor-arch-frame {
+    max-width: 560px;
+    padding: 76px 44px 48px;
+  }
+}
+
+.noor-arch-frame__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.noor-arch-frame__outer {
+  fill: rgba(0, 40, 80, 0.24);
+  stroke: rgba(192, 124, 36, 0.38);
+  stroke-width: 1.8;
+  transition: fill 240ms ease, stroke 240ms ease;
+}
+
+.noor-arch-frame__inner {
+  fill: none;
+  stroke: rgba(245, 216, 158, 0.16);
+  stroke-width: 1.1;
+}
+
+.noor-arch-frame--twilight .noor-arch-frame__outer {
+  fill: rgba(8, 32, 62, 0.44);
+  stroke: rgba(230, 169, 78, 0.56);
+}
+
+.noor-arch-frame--dawn .noor-arch-frame__outer {
+  fill: rgba(251, 247, 239, 0.72);
+  stroke: rgba(0, 40, 80, 0.32);
+}
+
+.noor-arch-frame--dawn .noor-arch-frame__inner {
+  stroke: rgba(192, 124, 36, 0.48);
+}
+
+.noor-arch-frame__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+/* ListenOrb pond-ripple feedback */
+.noor-listen-orb {
+  position: relative;
+  overflow: visible;
+}
+
+.noor-listen-orb__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.noor-listen-orb__ripple {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid rgba(245, 216, 158, 0.65);
+  pointer-events: none;
+  animation: noor-pond-ripple 1.4s ease-out infinite;
+}
+
+/* React Bits BlurText lightweight CSS reveal */
+@keyframes noor-blur-reveal {
+  0% {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.noor-blur-text {
+  display: inline-block;
+  animation: noor-blur-reveal 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
